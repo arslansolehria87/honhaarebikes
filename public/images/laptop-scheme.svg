@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#01411C"/>
+  <rect x="240" y="105" width="320" height="200" rx="14" fill="#FFFFFF"/>
+  <rect x="258" y="123" width="284" height="164" rx="6" fill="#0A5C2E"/>
+  <path d="M195 315H605L580 345H220L195 315Z" fill="#C9A227"/>
+  <text x="400" y="212" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="bold">PM LAPTOP SCHEME</text>
+  <text x="400" y="402" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="bold">PM YOUTH LAPTOP SCHEME</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#01411C"/>
+  <circle cx="680" cy="90" r="140" fill="#0A5C2E" opacity="0.6"/>
+  <circle cx="120" cy="390" r="110" fill="#C9A227" opacity="0.18"/>
+  <rect x="60" y="60" width="680" height="330" rx="18" fill="#FFFFFF" fill-opacity="0.08" stroke="#C9A227" stroke-width="2"/>
+  <path d="M400 120L520 175L400 230L280 175L400 120Z" fill="#C9A227"/>
+  <path d="M320 202V255C320 275 355 292 400 292C445 292 480 275 480 255V202L400 238L320 202Z" fill="#FFFFFF"/>
+  <rect x="512" y="178" width="8" height="72" rx="4" fill="#C9A227"/>
+  <circle cx="516" cy="256" r="10" fill="#C9A227"/>
+  <text x="400" y="345" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="28" font-weight="bold">HONHAAR SCHOLARSHIP 2026</text>
+  <text x="400" y="378" text-anchor="middle" fill="#C9A227" font-family="Arial, sans-serif" font-size="18" font-weight="bold">50,000 Scholarships • 100% Tuition Fee Free</text>
+</svg>

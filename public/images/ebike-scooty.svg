@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F2F2F2"/>
+  <rect x="0" y="0" width="800" height="16" fill="#01411C"/>
+  <rect x="0" y="434" width="800" height="16" fill="#01411C"/>
+  <circle cx="290" cy="285" r="52" stroke="#111111" stroke-width="14" fill="#FFFFFF"/>
+  <circle cx="290" cy="285" r="14" fill="#EC4899"/>
+  <circle cx="520" cy="285" r="52" stroke="#111111" stroke-width="14" fill="#FFFFFF"/>
+  <circle cx="520" cy="285" r="14" fill="#EC4899"/>
+  <path d="M290 285L350 215H465L520 285" stroke="#111111" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M350 215L320 145H275" stroke="#EC4899" stroke-width="14" stroke-linecap="round"/>
+  <rect x="340" y="185" width="110" height="26" rx="13" fill="#EC4899"/>
+  <rect x="445" y="140" width="38" height="75" rx="12" fill="#111111"/>
+  <path d="M395 110L382 135H402L390 160" stroke="#01411C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="388" text-anchor="middle" fill="#01411C" font-family="Arial, sans-serif" font-size="26" font-weight="bold">CM PUNJAB E-BIKE SCHEME PHASE 3</text>
+  <text x="400" y="416" text-anchor="middle" fill="#333333" font-family="Arial, sans-serif" font-size="17" font-weight="bold">100,000 Bikes • Rs 3,028/Month • Distribution 15 Dec 2026</text>
+</svg>

@@ -1,0 +1,415 @@
+import { GuideFAQ, GuideSection } from "@/data/guides";
+
+export interface BlogPost {
+  slug: string;
+  title: string;
+  urduTitle: string;
+  category: "Education" | "Transport" | "Housing" | "Agriculture & Welfare";
+  excerpt: string;
+  metaTitle: string;
+  metaDescription: string;
+  date: string;
+  readingTime: string;
+  officialPortalUrl: string;
+  officialPortalLabel: string;
+  overview: { label: string; value: string }[];
+  sections: GuideSection[];
+  faqs: GuideFAQ[];
+}
+
+export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "honhaar-scholarship-affidavit-and-merit-formula-guide",
+    title: "Honhaar Scholarship 2026: How 30% Matric + 70% Inter Merit & E-Stamp Affidavit Work",
+    urduTitle: "ہونہار سکالرشپ 2026: میٹرک 30٪ اور انٹر 70٪ میرٹ فارمولا اور ای سٹامپ حلف نامہ کی مکمل تفصیل",
+    category: "Education",
+    excerpt:
+      "Understand the exact PHEC merit formula, E-Stamp Rs 50/100 affidavit rules, and how to avoid rejection during university scrutiny.",
+    metaTitle: "Honhaar Scholarship Merit Formula & E-Stamp Affidavit Guide 2026 - HonhaarBikeUpdate",
+    metaDescription:
+      "Learn how the Honhaar Scholarship 2026 merit formula (30% Matric + 70% Intermediate) works and how to prepare a valid E-Stamp income affidavit.",
+    date: "December 2, 2026",
+    readingTime: "6 min read",
+    officialPortalUrl: "https://honhaarscholarship.punjabhec.gov.pk/",
+    officialPortalLabel: "Open Official Honhaar Portal",
+    overview: [
+      { label: "Topic", value: "Honhaar Merit Formula & Affidavit" },
+      { label: "Merit Formula", value: "30% Matric + 70% Intermediate" },
+      { label: "Income Ceiling", value: "Rs 350,000 (Public) / Rs 500,000 (Private)" },
+      { label: "Affidavit Type", value: "E-Stamp Paper (Rs 50 or Rs 100)" },
+    ],
+    sections: [
+      {
+        id: "merit-formula",
+        heading: "How the Honhaar Merit Score Is Calculated",
+        urduNote: "ہونہار سکالرشپ کا میرٹ کیسے بنتا ہے؟",
+        paragraphs: [
+          "Many 1st-semester applicants assume that only their FSc or ICS marks decide their selection. In reality, the Punjab Higher Education Commission (PHEC) uses a weighted merit formula: 30% weightage is given to your Matriculation (SSC) percentage, and 70% weightage is given to your Intermediate (HSSC) percentage.",
+          "For example, if a student scored 90% in Matric and 80% in FSc, their weighted score is (90 × 0.30) + (80 × 0.70) = 27 + 56 = 83.00%. This ensures consistent academic performers across Punjab universities, medical colleges, and HED colleges are rewarded fairly.",
+        ],
+      },
+      {
+        id: "affidavit-rules",
+        heading: "Preparing the E-Stamp Income Affidavit Without Mistakes",
+        urduNote: "آمدنی کا ای سٹامپ حلف نامہ بنوانے کا صحیح طریقہ",
+        paragraphs: [
+          "During university focal-person verification, the most common reason for application hold is an improper income affidavit. Always download the official Sample Affidavit inside your Honhaar portal account and print it on a valid Punjab E-Stamp paper (Rs 50 or Rs 100).",
+        ],
+        bullets: [
+          "Mention your father/guardian's exact monthly income from all sources (must be below Rs 350,000 for public universities).",
+          "Get the affidavit signed by your parent/guardian and attested by a registered Oath Commissioner.",
+          "Scan the entire E-Stamp barcode and text clearly in PDF/JPG before uploading.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I use a plain white paper instead of an E-Stamp paper?",
+        answer: "No, an E-Stamp paper is mandatory as required by PHEC verification guidelines.",
+      },
+      {
+        question: "Does 2nd semester onward also use Matric/FSc weightage?",
+        answer: "No, 2nd semester onward students are evaluated on their latest university GPA/CGPA or annual exam percentage.",
+      },
+    ],
+  },
+  {
+    slug: "cm-punjab-ebike-phase-3-december-distribution-and-juvenile-license",
+    title: "CM Punjab E-Bike Scheme Phase 3: December 2026 Delivery, BOP Financing & Juvenile License",
+    urduTitle: "سی ایم پنجاب ای بائیک سکیم فیز 3: دسمبر 2026 تقسیم، بینک آف پنجاب قسط اور جووینائل لائسنس",
+    category: "Transport",
+    excerpt:
+      "Everything students need to know about the Rs 199,000 electric scooty, Rs 90,000 GoPb subsidy, Rs 3,028 monthly plan, and 16+ juvenile permit.",
+    metaTitle: "CM Punjab E-Bike Phase 3 December 2026 Delivery & Juvenile License Guide - HonhaarBikeUpdate",
+    metaDescription:
+      "CM Punjab E-Bike Scheme Phase 3 December 2026 update: Rs 199,000 price, Rs 90,000 subsidy, 3-year 0% interest plan, and 16-year juvenile driving permit guide.",
+    date: "December 2, 2026",
+    readingTime: "6 min read",
+    officialPortalUrl: "https://bikes.punjab.gov.pk/",
+    officialPortalLabel: "Visit Official E-Bike Portal",
+    overview: [
+      { label: "Scheme", value: "CM Punjab Green Initiative E-Bikes" },
+      { label: "Scooty Price", value: "PKR 199,000/-" },
+      { label: "GoPb Subsidy", value: "Rs 90,000 Capital Subsidy" },
+      { label: "Financing", value: "3 Years (0% Interest, No Down Payment)" },
+    ],
+    sections: [
+      {
+        id: "financing-breakdown",
+        heading: "How the Rs 3,028 Monthly Installment Works",
+        urduNote: "ای بائیک کی ماہانہ قسط اور سرکاری سبسڈی کی تفصیل",
+        paragraphs: [
+          "Under the Chief Minister Youth Initiative, the base price of the 72V 30Ah electric scooty is PKR 199,000. The Government of Punjab contributes Rs 90,000 as a direct capital subsidy, reducing the payable amount to Rs 109,000.",
+          "With 0% interest and zero down payment over 36 months (3 years) through Bank of Punjab, the monthly installment comes to approximately Rs 3,028. Furthermore, registration, insurance, token tax, helmet, and safety rods are covered by GoPb.",
+        ],
+      },
+      {
+        id: "juvenile-license",
+        heading: "How 16-Year-Old Students Can Get a Juvenile Driving Permit",
+        urduNote: "16 سال کے طلبہ جووینائل ڈرائیونگ پرمٹ کیسے بنوائیں؟",
+        paragraphs: [
+          "Many college students aged 16 or 17 hesitate to apply because they do not yet hold a CNIC. Punjab Traffic Police issues a Juvenile Driving Permit specifically for applicants aged 16+.",
+        ],
+        bullets: [
+          "Visit your district Traffic Police Khidmat Markaz with your original B-Form / CRC.",
+          "Bring a parent/guardian CNIC and signed consent form.",
+          "Complete the basic road-sign test and receive your Juvenile Permit to qualify on bikes.punjab.gov.pk.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the minimum monthly income required for the guarantor?",
+        answer: "The guarantor (parent/guardian) must have a verifiable monthly income of at least PKR 40,000 with a recent bank statement.",
+      },
+      {
+        question: "Are students in federally chartered universities eligible for E-Bike?",
+        answer: "No, as per official portal rules, students enrolled in federally chartered institutes and their campuses are not eligible.",
+      },
+    ],
+  },
+  {
+    slug: "punjab-rashan-card-nigehban-program-2026-pser-guide",
+    title: "Punjab Rashan Card & Nigehban Program 2026 – PSER Registration & Monthly Subsidy Guide",
+    urduTitle: "پنجاب راشن کارڈ اور نگہبان پروگرام 2026: PSER رجسٹریشن اور ماہانہ سبسڈی کی مکمل تفصیل",
+    category: "Agriculture & Welfare",
+    excerpt:
+      "Step-by-step guide to Punjab Socio-Economic Registry (PSER) survey, eligibility for Rashan Card subsidies, and how to verify your household record.",
+    metaTitle: "Punjab Rashan Card 2026 PSER Registration & Eligibility Guide - HonhaarBikeUpdate",
+    metaDescription:
+      "Learn how to register for Punjab Rashan Card 2026 via PSER (pser.punjab.gov.pk), eligibility criteria, required documents, and monthly flour/grocery subsidy.",
+    date: "December 2, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://pser.punjab.gov.pk/",
+    officialPortalLabel: "Visit Official PSER Punjab Portal",
+    overview: [
+      { label: "Programme", value: "Punjab Rashan Card / Nigehban Relief" },
+      { label: "Registry Portal", value: "pser.punjab.gov.pk" },
+      { label: "Eligibility Basis", value: "Punjab Socio-Economic Registry (PSER)" },
+      { label: "Target Group", value: "Low-Income & Daily-Wage Families" },
+    ],
+    sections: [
+      {
+        id: "what-is-pser",
+        heading: "Why PSER Registration Is Mandatory for Punjab Rashan Card",
+        urduNote: "پنجاب راشن کارڈ کے لیے PSER سروے کیوں ضروری ہے؟",
+        paragraphs: [
+          "The Government of Punjab consolidated its food and welfare relief initiatives—including the Nigehban Ramazan Package and Punjab Rashan Card—under the Punjab Socio-Economic Registry (PSER). Instead of standing in long queues, deserving households are verified digitally through PSER.",
+          "Once your household data is verified in PSER, your family becomes eligible for subsidized flour, pulses, cooking oil, and utility relief at registered Punjab utility outlets and kiryana partners.",
+        ],
+      },
+      {
+        id: "how-to-register-pser",
+        heading: "How to Complete Your PSER Survey Online or at Union Council",
+        bullets: [
+          "Visit pser.punjab.gov.pk and create an account using your CNIC and registered mobile number.",
+          "Enter complete family member details, monthly income, employment status, and electricity/gas meter reference numbers.",
+          "If you do not have internet access, visit your nearest Union Council / Municipal Committee PSER registration desk free of charge.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is there any fee for PSER Rashan Card registration?",
+        answer: "No, PSER registration both online and at Union Council desks is 100% free.",
+      },
+      {
+        question: "Can BISP 8171 beneficiaries also register in PSER?",
+        answer: "Yes, registering in PSER ensures your household is included in Punjab-specific relief programs.",
+      },
+    ],
+  },
+  {
+    slug: "apni-chhat-apna-ghar-pmt-score-and-installment-plan",
+    title: "Apni Chhat Apna Ghar Phase 2: PMT Score Check, 5 Marla Plot Rules & Loan Repayment",
+    urduTitle: "اپنی چھت اپنا گھر فیز 2: PMT سکور، 5 مرلہ پلاٹ کی شرائط اور ماہانہ قسط کا حساب",
+    category: "Housing",
+    excerpt:
+      "Detailed breakdown of the Rs 15 Lakh interest-free housing loan, PMT poverty score threshold, and district-wise quota in Punjab.",
+    metaTitle: "Apni Chhat Apna Ghar Phase 2 PMT Score & Loan Repayment Guide - HonhaarBikeUpdate",
+    metaDescription:
+      "Understand Apni Chhat Apna Ghar Phase 2 PMT score requirements, 5 Marla urban / 10 Marla rural plot rules, and 7-9 year Rs 14,000 monthly repayment.",
+    date: "December 2, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://acag.punjab.gov.pk/",
+    officialPortalLabel: "Check ACAG Official Portal",
+    overview: [
+      { label: "Scheme", value: "Apni Chhat Apna Ghar Phase 2" },
+      { label: "Loan Limit", value: "Rs 1,500,000 (Interest-Free)" },
+      { label: "Plot Limit", value: "5 Marla Urban / 10 Marla Rural" },
+      { label: "Portal", value: "acag.punjab.gov.pk" },
+    ],
+    sections: [
+      {
+        id: "pmt-and-plot",
+        heading: "Understanding PMT Score & Land Ownership Verification",
+        urduNote: "PMT سکور اور زمین کی ملکیت کی تصدیق کیسے ہوتی ہے؟",
+        paragraphs: [
+          "To ensure the Rs 15 Lakh interest-free loan reaches genuinely deserving families, PHATA cross-checks two records: your household's Proxy Means Test (PMT) score from NSER/PSER and your plot's computerized Fard or Registry.",
+          "Applicants must own up to 5 Marla in urban areas or up to 10 Marla in rural Punjab on the date of application, with no active bank loan defaults.",
+        ],
+      },
+      {
+        id: "disbursement",
+        heading: "How the Rs 15 Lakh Loan Is Released in Tranches",
+        bullets: [
+          "Tranche 1 is released after plot verification and foundation/DPC inspection.",
+          "Tranche 2 is released when walls reach lintel/roof level.",
+          "Monthly repayment (~Rs 14,000) begins after a 3-month construction grace period.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a woman apply as head of household in Apni Chhat Apna Ghar?",
+        answer: "Yes, if she is listed as the head of her nuclear family in NADRA records and owns the plot.",
+      },
+    ],
+  },
+  {
+    slug: "pm-youth-laptop-scheme-specs-and-cgpa-calculation",
+    title: "PM Youth Laptop Scheme 2026: Expected Laptop Specs, CGPA Criteria & Focal Person Verification",
+    urduTitle: "وزیراعظم یوتھ لیپ ٹاپ سکیم 2026: لیپ ٹاپ سپیسیفیکیشنز، CGPA معیار اور تصدیق",
+    category: "Education",
+    excerpt:
+      "Prepare for the upcoming PM Laptop Scheme cycle: learn how HEC calculates merit, what documents your university Focal Person checks, and expected specs.",
+    metaTitle: "PM Youth Laptop Scheme 2026 Specs & CGPA Merit Guide - HonhaarBikeUpdate",
+    metaDescription:
+      "Complete guide on PM Youth Laptop Scheme merit calculation, minimum CGPA requirements for BS/MS/PhD students, and Focal Person verification.",
+    date: "December 2, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://laptop.pmyp.gov.pk/",
+    officialPortalLabel: "Visit PMYP Laptop Portal",
+    overview: [
+      { label: "Programme", value: "PM Youth Laptop Scheme (HEC)" },
+      { label: "Eligible Degrees", value: "BS (4/5 Yr), MS/MPhil, PhD" },
+      { label: "Minimum Merit", value: "2.80+ CGPA / 70%+ Marks" },
+      { label: "Portal", value: "laptop.pmyp.gov.pk" },
+    ],
+    sections: [
+      {
+        id: "focal-person",
+        heading: "Role of Your University Focal Person",
+        paragraphs: [
+          "Even if you submit your online form on laptop.pmyp.gov.pk with high grades, your application remains 'Pending Verification' until your university's designated Focal Person confirms your active enrollment and CGPA.",
+          "Always verify that your department's student record matches your CNIC and university registration number before the portal closes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do 1st semester BS students apply with Matric/Inter marks?",
+        answer: "Yes, 1st semester students without a university GPA are ranked using their Intermediate percentage.",
+      },
+    ],
+  },
+  {
+    slug: "kisan-card-and-green-tractor-scheme-punjab-2026",
+    title: "Maryam Nawaz Kisan Card & Green Tractor Scheme 2026: Rs 10 Lakh Subsidy & Seed Loans",
+    urduTitle: "مریم نواز کسان کارڈ اور گرین ٹریکٹر سکیم 2026: 10 لاکھ سبسڈی اور بلاسود زرعی قرضہ",
+    category: "Agriculture & Welfare",
+    excerpt:
+      "How Punjab farmers can use the Kisan Card for interest-free fertilizer/seed loans and apply for the Rs 10 Lakh Green Tractor subsidy.",
+    metaTitle: "Kisan Card & Green Tractor Scheme Punjab 2026 Guide - HonhaarBikeUpdate",
+    metaDescription:
+      "Learn how Punjab farmers qualify for Maryam Nawaz Kisan Card interest-free agricultural loans and Rs 10 Lakh CM Punjab Green Tractor subsidy.",
+    date: "December 2, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://gts.punjab.gov.pk/",
+    officialPortalLabel: "Visit Green Tractor Portal",
+    overview: [
+      { label: "Schemes", value: "Kisan Card + Green Tractor" },
+      { label: "Tractor Subsidy", value: "Rs 1,000,000 per Tractor" },
+      { label: "Kisan Card Loan", value: "Up to Rs 150,000 Interest-Free" },
+      { label: "Land Limit", value: "1 to 50 Acres (PLRA Verified)" },
+    ],
+    sections: [
+      {
+        id: "kisan-card-benefits",
+        heading: "How Kisan Card Helps Small Farmers Before Harvest",
+        paragraphs: [
+          "Registered Punjab farmers owning 1 to 12.5 acres can obtain an interest-free loan of up to Rs 30,000 per acre (up to Rs 150,000 per crop season) via the Kisan Card to buy certified seeds, DAP, urea, and pesticides at controlled rates.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How do I register for the Punjab Kisan Card?",
+        answer: "Send PKC <space> CNIC number to 8070 from your registered SIM or visit your local Agriculture Extension office.",
+      },
+    ],
+  },
+  {
+    slug: "punjab-himmat-card-and-bewa-sahara-card-2026",
+    title: "CM Punjab Himmat Card & Bewa Sahara Card 2026: Quarterly Stipend & Verification Guide",
+    urduTitle: "سی ایم پنجاب ہمت کارڈ اور بیوہ سہارا کارڈ 2026: سہ ماہی وظیفہ اور رجسٹریشن کا طریقہ",
+    category: "Agriculture & Welfare",
+    excerpt:
+      "Eligibility criteria, Social Welfare Department verification, and ATM cash withdrawal process for differently-abled persons under Himmat Card.",
+    metaTitle: "CM Punjab Himmat Card 2026 Eligibility & Quarterly Stipend Guide - HonhaarBikeUpdate",
+    metaDescription:
+      "Complete guide for CM Punjab Himmat Card 2026: Rs 10,500 quarterly stipend for persons with disabilities, DPMIS registration, and Bank of Punjab ATM card.",
+    date: "December 2, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://dpmis.punjab.gov.pk/",
+    officialPortalLabel: "Visit Official DPMIS Punjab Portal",
+    overview: [
+      { label: "Scheme", value: "CM Punjab Himmat Card" },
+      { label: "Department", value: "Social Welfare & Bait-ul-Maal Punjab" },
+      { label: "Stipend", value: "Rs 10,500 Quarterly via BOP ATM" },
+      { label: "Portal", value: "dpmis.punjab.gov.pk" },
+    ],
+    sections: [
+      {
+        id: "eligibility",
+        heading: "Who Qualifies for the Himmat Card?",
+        paragraphs: [
+          "Differently-abled citizens certified as unable to work by the District Assessment Board (and holding a Special CNIC with disability logo) receive Rs 10,500 every quarter directly through Bank of Punjab ATM cards.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Where should I register if my disability certificate is not in DPMIS?",
+        answer: "Visit your district Social Welfare & Bait-ul-Maal office with your Special CNIC and medical board certificate.",
+      },
+    ],
+  },
+  {
+    slug: "cm-punjab-dhee-rani-programme-2026-guide",
+    title: "CM Punjab Dhee Rani Programme 2026: Rs 100,000 Salami Grant & Online Apply Guide",
+    urduTitle: "وزیر اعلیٰ پنجاب دھی رانی پروگرام 2026: ایک لاکھ روپے سلامی اور آن لائن اپلائی کا طریقہ",
+    category: "Agriculture & Welfare",
+    excerpt:
+      "How deserving families in Punjab can apply for the CM Punjab Mass Marriage (Dhee Rani) Programme for Rs 100,000 salami and household essentials.",
+    metaTitle: "CM Punjab Dhee Rani Programme 2026 Online Apply & Eligibility - HonhaarBikeUpdate",
+    metaDescription:
+      "CM Punjab Dhee Rani Programme 2026 guide: Rs 100,000 wedding salami via ATM card, collective marriage support, and official cmp.punjab.gov.pk apply steps.",
+    date: "December 2, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://cmp.punjab.gov.pk/",
+    officialPortalLabel: "Visit Official Dhee Rani Portal",
+    overview: [
+      { label: "Programme", value: "CM Punjab Dhee Rani Programme" },
+      { label: "Financial Gift", value: "Rs 100,000 Salami + Essentials" },
+      { label: "Age Limit (Bride)", value: "18 to 40 Years" },
+      { label: "Portal", value: "cmp.punjab.gov.pk" },
+    ],
+    sections: [
+      {
+        id: "eligibility",
+        heading: "Eligibility & Required Documents for Dhee Rani Programme",
+        bullets: [
+          "Bride must be aged 18 to 40 years and hold a valid Punjab domicile/CNIC.",
+          "Priority is given to orphaned, differently-abled, or extremely low-income families.",
+          "Apply online at cmp.punjab.gov.pk or call helpline 1312.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the official helpline for Dhee Rani Programme?",
+        answer: "You can call the Social Welfare helpline at 1312 for verified assistance.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-spot-fake-sarkari-scheme-websites-in-pakistan",
+    title: "How Pakistani Students Can Spot Fake Scholarship & E-Bike Websites (Safety Guide 2026)",
+    urduTitle: "جعلی سرکاری سکیم ویب سائٹس اور فراڈ سے بچنے کا طریقہ (طلبہ کے لیے حفاظتی گائیڈ)",
+    category: "Education",
+    excerpt:
+      "Protect your CNIC, bank account, and portal passwords from WhatsApp scams. Always verify official .gov.pk domains before entering personal data.",
+    metaTitle: "How to Spot Fake Sarkari Scheme Websites in Pakistan - HonhaarBikeUpdate",
+    metaDescription:
+      "Safety checklist for Pakistani students: how to identify fake Honhaar Scholarship, E-Bike, and BISP 8171 scams and verify official .gov.pk domains.",
+    date: "December 2, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://punjab.gov.pk/",
+    officialPortalLabel: "Visit Official Punjab Portal",
+    overview: [
+      { label: "Rule #1", value: "Only enter CNIC/Password on .gov.pk" },
+      { label: "Rule #2", value: "Official schemes never charge JazzCash/EasyPaisa fees" },
+      { label: "Rule #3", value: "Ignore WhatsApp links promising instant approval" },
+    ],
+    sections: [
+      {
+        id: "red-flags",
+        heading: "5 Red Flags of a Fake Government Scheme Website",
+        bullets: [
+          "Asking for registration fees via JazzCash, EasyPaisa, or personal bank accounts.",
+          "Asking for your Honhaar or E-Bike portal password on a non-.gov.pk domain.",
+          "Promising '100% guaranteed approval' without merit or balloting.",
+          "Suspicious URLs like .blogspot, .xyz, or misspelled government names.",
+          "Sending fake SMS from personal 11-digit mobile numbers instead of 8171 or 8070.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does HonhaarBikeUpdate.com store my CNIC or password?",
+        answer: "Never. HonhaarBikeUpdate.com is strictly an informational guide and always redirects you to official .gov.pk portals.",
+      },
+    ],
+  },
+];

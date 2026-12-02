@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0A5C2E"/>
+  <path d="M400 95L580 220H220L400 95Z" fill="#C9A227"/>
+  <rect x="260" y="220" width="280" height="145" fill="#FFFFFF" rx="8"/>
+  <rect x="370" y="275" width="60" height="90" fill="#01411C" rx="4"/>
+  <rect x="290" y="255" width="52" height="48" fill="#0A5C2E" rx="4"/>
+  <rect x="458" y="255" width="52" height="48" fill="#0A5C2E" rx="4"/>
+  <text x="400" y="405" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="25" font-weight="bold">APNI CHHAT APNA GHAR SCHEME</text>
+</svg>
