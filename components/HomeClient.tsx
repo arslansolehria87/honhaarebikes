@@ -351,7 +351,7 @@ export function HomeClient() {
       <section className="mx-auto max-w-7xl px-4 py-12 space-y-12">
         <div>
           <h2 className="font-heading text-[24px] md:text-[28px] font-bold text-black text-center mb-8">
-            Why Students Trust HonhaarBikeUpdate.com
+            Why Students Trust Honhaar Ebikes.com
           </h2>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             <Card>

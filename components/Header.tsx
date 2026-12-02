@@ -71,7 +71,7 @@ export function Header() {
       {/* Main Header: Logo Left, Search Right */}
       <div className="border-b border-gov-border bg-white">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
-          <Link href="/" className="shrink-0" aria-label="HonhaarBikeUpdate Home">
+          <Link href="/" className="shrink-0" aria-label="Honhaar Ebikes Home">
             <BrandLogo />
           </Link>
 
@@ -110,7 +110,7 @@ export function Header() {
               </SheetTrigger>
               <SheetContent side="left" className="flex flex-col gap-5">
                 <SheetHeader>
-                  <SheetTitle>HonhaarBikeUpdate.com</SheetTitle>
+                  <SheetTitle>Honhaar Ebikes.com</SheetTitle>
                 </SheetHeader>
                 <form onSubmit={handleSearch} className="flex gap-2">
                   <Input

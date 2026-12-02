@@ -21,7 +21,7 @@ export function ContactClient() {
     toast({
       title: "Message Sent Successfully!",
       description:
-        "Thank you for contacting HonhaarBikeUpdate.com. Our Sargodha Student Team will respond soon.",
+        "Thank you for contacting Honhaar Ebikes.com. Our Sargodha Student Team will respond soon.",
     });
     setName("");
     setEmail("");

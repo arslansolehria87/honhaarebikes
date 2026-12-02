@@ -493,6 +493,6 @@ export const HONHAAR_33_FAQS: HonhaarFAQ[] = [
     id: "33",
     question: "Where can applicants obtain authentic information about the Honhaar Scholarship Program?",
     answer:
-      "Always rely on the official PHEC portal honhaarscholarship.punjabhec.gov.pk or verified informational guides like HonhaarBikeUpdate.com.",
+      "Always rely on the official PHEC portal honhaarscholarship.punjabhec.gov.pk or verified informational guides like Honhaar Ebikes.com.",
   },
 ];

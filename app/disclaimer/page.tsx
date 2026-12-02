@@ -4,9 +4,9 @@ import { ChevronRight, ShieldAlert } from "lucide-react";
 import { SITE_CONFIG } from "@/data/schemes";
 
 export const metadata: Metadata = {
-  title: "Disclaimer - HonhaarBikeUpdate",
+  title: "Disclaimer - Honhaar Ebikes",
   description:
-    "Official Disclaimer: HonhaarBikeUpdate.com is an independent informational blog and is NOT affiliated with the Government of Punjab or Government of Pakistan.",
+    "Official Disclaimer: Honhaar Ebikes.com is an independent informational blog and is NOT affiliated with the Government of Punjab or Government of Pakistan.",
   alternates: {
     canonical: "/disclaimer",
   },

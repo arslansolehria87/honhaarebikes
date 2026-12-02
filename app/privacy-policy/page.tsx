@@ -4,9 +4,9 @@ import { ChevronRight } from "lucide-react";
 import { SITE_CONFIG } from "@/data/schemes";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy - HonhaarBikeUpdate",
+  title: "Privacy Policy - Honhaar Ebikes",
   description:
-    "Privacy Policy for HonhaarBikeUpdate.com explaining cookie usage, Google AdSense advertising, and our zero CNIC/password storage policy.",
+    "Privacy Policy for Honhaar Ebikes.com explaining cookie usage, Google AdSense advertising, and our zero CNIC/password storage policy.",
   alternates: {
     canonical: "/privacy-policy",
   },

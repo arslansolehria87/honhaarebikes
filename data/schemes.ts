@@ -26,16 +26,16 @@ export interface SchemeItem {
 }
 
 export const SITE_CONFIG = {
-  name: "HonhaarBikeUpdate",
-  domain: "HonhaarBikeUpdate.com",
-  url: "https://honhaarbikeupdate.com",
+  name: "Honhaar Ebikes",
+  domain: "Honhaar Ebikes.com",
+  url: "https://honhaarebikes.com",
   tagline: "Sarkari Schemes Ki Sab Se Tez Aur Sachi Update - Sargodha, Punjab, Pakistan",
   helplineReference: "042-99212260",
   authorTeam: "Sargodha Student Team (University of Sargodha - 6th Semester, MAD & E-Commerce)",
-  email: "contact@honhaarbikeupdate.com",
-  whatsappChannel: "https://whatsapp.com/channel/0029VaHonhaarBikeUpdate",
-  facebookPage: "https://facebook.com/HonhaarBikeUpdate",
-  youtubeChannel: "https://youtube.com/@HonhaarBikeUpdate",
+  email: "contact@honhaarebikes.com",
+  whatsappChannel: "https://whatsapp.com/channel/0029VaHonhaarEbikes",
+  facebookPage: "https://facebook.com/HonhaarEbikes",
+  youtubeChannel: "https://youtube.com/@HonhaarEbikes",
 };
 
 export const BREAKING_NEWS = [

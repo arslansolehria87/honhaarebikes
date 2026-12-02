@@ -4,7 +4,7 @@ export const APNI_CHHAT_GUIDE: GuideArticle = {
   slug: "/apni-chhat-apna-ghar",
   title: "Apni Chhat Apna Ghar Scheme 2026 – Online Apply, Eligibility & Interest-Free Loan Details",
   urduTitle: "اپنی چھت اپنا گھر سکیم 2026: بلاسود قرضہ، اہلیت اور آن لائن اپلائی کرنے کا طریقہ",
-  metaTitle: "Apni Chhat Apna Ghar Apply Online 2026 | Eligibility & Loan Guide - HonhaarBikeUpdate",
+  metaTitle: "Apni Chhat Apna Ghar Apply Online 2026 | Eligibility & Loan Guide - Honhaar Ebikes",
   metaDescription:
     "Apni Chhat Apna Ghar Scheme Phase 2 guide: Rs 15 Lakh interest-free housing loan in Punjab, eligibility criteria, required documents, and official acag.punjab.gov.pk link.",
   author: "Sargodha Student Team",
@@ -81,7 +81,7 @@ export const PM_LAPTOP_GUIDE: GuideArticle = {
   slug: "/pm-laptop-scheme",
   title: "PM Youth Laptop Scheme 2026 – Eligibility, Merit Criteria & Status Guide",
   urduTitle: "وزیراعظم یوتھ لیپ ٹاپ سکیم 2026: اہلیت، میرٹ اور اپلائی کرنے کا طریقہ",
-  metaTitle: "PM Laptop Scheme 2026 Pakistan | Eligibility & Official Portal Guide - HonhaarBikeUpdate",
+  metaTitle: "PM Laptop Scheme 2026 Pakistan | Eligibility & Official Portal Guide - Honhaar Ebikes",
   metaDescription:
     "Complete guide to Prime Minister Youth Laptop Scheme Pakistan: eligibility for BS, MS, and PhD students, required CGPA, and official laptop.pmyp.gov.pk link.",
   author: "Sargodha Student Team",
@@ -149,7 +149,7 @@ export const KISAN_TRACTOR_GUIDE: GuideArticle = {
   slug: "/kisan-tractor-scheme",
   title: "CM Punjab Green Tractor Scheme 2026 – Rs 10 Lakh Subsidy, Eligibility & Apply Guide",
   urduTitle: "وزیر اعلیٰ پنجاب کسان گرین ٹریکٹر سکیم 2026: 10 لاکھ روپے سبسڈی اور اہلیت",
-  metaTitle: "Kisan Tractor Scheme 2026 | CM Punjab Green Tractor Subsidy Guide - HonhaarBikeUpdate",
+  metaTitle: "Kisan Tractor Scheme 2026 | CM Punjab Green Tractor Subsidy Guide - Honhaar Ebikes",
   metaDescription:
     "CM Punjab Green Tractor Scheme 2026 guide: Rs 10 Lakh government subsidy per tractor, land ownership eligibility (1 to 50 acres), and official gts.punjab.gov.pk link.",
   author: "Sargodha Student Team",
@@ -210,7 +210,7 @@ export const BISP_8171_GUIDE: GuideArticle = {
   slug: "/bisp-8171",
   title: "BISP 8171 Kafalat & Taleemi Wazaif – Online CNIC Payment Check Guide 2026",
   urduTitle: "بے نظیر انکم سپورٹ 8171: شناختی کارڈ کے ذریعے رقم اور اہلیت چیک کرنے کا طریقہ",
-  metaTitle: "BISP 8171 Payment Check Online 2026 | CNIC Verification Guide - HonhaarBikeUpdate",
+  metaTitle: "BISP 8171 Payment Check Online 2026 | CNIC Verification Guide - Honhaar Ebikes",
   metaDescription:
     "Safe step-by-step guide for BISP 8171 Kafalat and Taleemi Wazaif payment check by CNIC via official 8171.bisp.gov.pk portal and SMS.",
   author: "Sargodha Student Team",

@@ -4,7 +4,7 @@ import { ChevronRight } from "lucide-react";
 import { StatusCheckTool } from "@/components/StatusCheckTool";
 
 export const metadata: Metadata = {
-  title: "E-Bike & Honhaar Status Check by CNIC Guide - HonhaarBikeUpdate",
+  title: "E-Bike & Honhaar Status Check by CNIC Guide - Honhaar Ebikes",
   description:
     "Step-by-step guide for CM Punjab E-Bike Phase 3 and Honhaar Scholarship 2026 status check by CNIC on official government portals.",
   alternates: {

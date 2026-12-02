@@ -4,9 +4,9 @@ import { ChevronRight } from "lucide-react";
 import { SITE_CONFIG } from "@/data/schemes";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions - HonhaarBikeUpdate",
+  title: "Terms & Conditions - Honhaar Ebikes",
   description:
-    "Terms and Conditions for using HonhaarBikeUpdate.com informational guides and resources.",
+    "Terms and Conditions for using Honhaar Ebikes.com informational guides and resources.",
   alternates: {
     canonical: "/terms",
   },

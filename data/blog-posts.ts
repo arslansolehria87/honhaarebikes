@@ -25,7 +25,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Understand the exact PHEC merit formula, E-Stamp Rs 50/100 affidavit rules, and how to avoid rejection during university scrutiny.",
-    metaTitle: "Honhaar Scholarship Merit Formula & E-Stamp Affidavit Guide 2026 - HonhaarBikeUpdate",
+    metaTitle: "Honhaar Scholarship Merit Formula & E-Stamp Affidavit Guide 2026 - Honhaar Ebikes",
     metaDescription:
       "Learn how the Honhaar Scholarship 2026 merit formula (30% Matric + 70% Intermediate) works and how to prepare a valid E-Stamp income affidavit.",
     date: "December 2, 2026",
@@ -80,7 +80,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Transport",
     excerpt:
       "Everything students need to know about the Rs 199,000 electric scooty, Rs 90,000 GoPb subsidy, Rs 3,028 monthly plan, and 16+ juvenile permit.",
-    metaTitle: "CM Punjab E-Bike Phase 3 December 2026 Delivery & Juvenile License Guide - HonhaarBikeUpdate",
+    metaTitle: "CM Punjab E-Bike Phase 3 December 2026 Delivery & Juvenile License Guide - Honhaar Ebikes",
     metaDescription:
       "CM Punjab E-Bike Scheme Phase 3 December 2026 update: Rs 199,000 price, Rs 90,000 subsidy, 3-year 0% interest plan, and 16-year juvenile driving permit guide.",
     date: "December 2, 2026",
@@ -135,7 +135,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "Step-by-step guide to Punjab Socio-Economic Registry (PSER) survey, eligibility for Rashan Card subsidies, and how to verify your household record.",
-    metaTitle: "Punjab Rashan Card 2026 PSER Registration & Eligibility Guide - HonhaarBikeUpdate",
+    metaTitle: "Punjab Rashan Card 2026 PSER Registration & Eligibility Guide - Honhaar Ebikes",
     metaDescription:
       "Learn how to register for Punjab Rashan Card 2026 via PSER (pser.punjab.gov.pk), eligibility criteria, required documents, and monthly flour/grocery subsidy.",
     date: "December 2, 2026",
@@ -186,7 +186,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Housing",
     excerpt:
       "Detailed breakdown of the Rs 15 Lakh interest-free housing loan, PMT poverty score threshold, and district-wise quota in Punjab.",
-    metaTitle: "Apni Chhat Apna Ghar Phase 2 PMT Score & Loan Repayment Guide - HonhaarBikeUpdate",
+    metaTitle: "Apni Chhat Apna Ghar Phase 2 PMT Score & Loan Repayment Guide - Honhaar Ebikes",
     metaDescription:
       "Understand Apni Chhat Apna Ghar Phase 2 PMT score requirements, 5 Marla urban / 10 Marla rural plot rules, and 7-9 year Rs 14,000 monthly repayment.",
     date: "December 2, 2026",
@@ -233,7 +233,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Prepare for the upcoming PM Laptop Scheme cycle: learn how HEC calculates merit, what documents your university Focal Person checks, and expected specs.",
-    metaTitle: "PM Youth Laptop Scheme 2026 Specs & CGPA Merit Guide - HonhaarBikeUpdate",
+    metaTitle: "PM Youth Laptop Scheme 2026 Specs & CGPA Merit Guide - Honhaar Ebikes",
     metaDescription:
       "Complete guide on PM Youth Laptop Scheme merit calculation, minimum CGPA requirements for BS/MS/PhD students, and Focal Person verification.",
     date: "December 2, 2026",
@@ -270,7 +270,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "How Punjab farmers can use the Kisan Card for interest-free fertilizer/seed loans and apply for the Rs 10 Lakh Green Tractor subsidy.",
-    metaTitle: "Kisan Card & Green Tractor Scheme Punjab 2026 Guide - HonhaarBikeUpdate",
+    metaTitle: "Kisan Card & Green Tractor Scheme Punjab 2026 Guide - Honhaar Ebikes",
     metaDescription:
       "Learn how Punjab farmers qualify for Maryam Nawaz Kisan Card interest-free agricultural loans and Rs 10 Lakh CM Punjab Green Tractor subsidy.",
     date: "December 2, 2026",
@@ -306,7 +306,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "Eligibility criteria, Social Welfare Department verification, and ATM cash withdrawal process for differently-abled persons under Himmat Card.",
-    metaTitle: "CM Punjab Himmat Card 2026 Eligibility & Quarterly Stipend Guide - HonhaarBikeUpdate",
+    metaTitle: "CM Punjab Himmat Card 2026 Eligibility & Quarterly Stipend Guide - Honhaar Ebikes",
     metaDescription:
       "Complete guide for CM Punjab Himmat Card 2026: Rs 10,500 quarterly stipend for persons with disabilities, DPMIS registration, and Bank of Punjab ATM card.",
     date: "December 2, 2026",
@@ -342,7 +342,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "How deserving families in Punjab can apply for the CM Punjab Mass Marriage (Dhee Rani) Programme for Rs 100,000 salami and household essentials.",
-    metaTitle: "CM Punjab Dhee Rani Programme 2026 Online Apply & Eligibility - HonhaarBikeUpdate",
+    metaTitle: "CM Punjab Dhee Rani Programme 2026 Online Apply & Eligibility - Honhaar Ebikes",
     metaDescription:
       "CM Punjab Dhee Rani Programme 2026 guide: Rs 100,000 wedding salami via ATM card, collective marriage support, and official cmp.punjab.gov.pk apply steps.",
     date: "December 2, 2026",
@@ -380,7 +380,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Protect your CNIC, bank account, and portal passwords from WhatsApp scams. Always verify official .gov.pk domains before entering personal data.",
-    metaTitle: "How to Spot Fake Sarkari Scheme Websites in Pakistan - HonhaarBikeUpdate",
+    metaTitle: "How to Spot Fake Sarkari Scheme Websites in Pakistan - Honhaar Ebikes",
     metaDescription:
       "Safety checklist for Pakistani students: how to identify fake Honhaar Scholarship, E-Bike, and BISP 8171 scams and verify official .gov.pk domains.",
     date: "December 2, 2026",
@@ -407,8 +407,8 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     faqs: [
       {
-        question: "Does HonhaarBikeUpdate.com store my CNIC or password?",
-        answer: "Never. HonhaarBikeUpdate.com is strictly an informational guide and always redirects you to official .gov.pk portals.",
+        question: "Does Honhaar Ebikes.com store my CNIC or password?",
+        answer: "Never. Honhaar Ebikes.com is strictly an informational guide and always redirects you to official .gov.pk portals.",
       },
     ],
   },

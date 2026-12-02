@@ -29,7 +29,7 @@ export function BrandLogo({ light = false }: { light?: boolean }) {
         viewBox="0 0 40 40"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        aria-label="HonhaarBikeUpdate Logo"
+        aria-label="Honhaar Ebikes Logo"
         className="shrink-0"
       >
         <circle
@@ -50,7 +50,7 @@ export function BrandLogo({ light = false }: { light?: boolean }) {
       <div className="flex flex-col leading-tight">
         <span className="font-heading text-lg sm:text-xl font-bold tracking-tight">
           <span className={light ? "text-white" : "text-gov-primary"}>
-            HonhaarBikeUpdate
+            Honhaar Ebikes
           </span>
           <span className="text-gov-gold">.com</span>
         </span>

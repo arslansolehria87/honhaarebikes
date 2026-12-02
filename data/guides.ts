@@ -38,7 +38,7 @@ export const HONHAAR_GUIDE: GuideArticle = {
   slug: "/honhaar-scholarship-2026",
   title: "Honhaar Scholarship 2026 Apply Online – Complete Eligibility, Documents & Step-by-Step Guide",
   urduTitle: "ہونہار سکالرشپ 2026: مکمل اہلیت، دستاویزات اور آن لائن اپلائی کرنے کا طریقہ",
-  metaTitle: "Honhaar Scholarship 2026 Apply Online | Eligibility, Last Date & Guide - HonhaarBikeUpdate",
+  metaTitle: "Honhaar Scholarship 2026 Apply Online | Eligibility, Last Date & Guide - Honhaar Ebikes",
   metaDescription:
     "Complete guide for Honhaar Scholarship 2026 apply online: 50,000 scholarships, 100% tuition fee coverage, eligibility, documents, and official portal link.",
   author: "Sargodha Student Team",
@@ -111,7 +111,7 @@ export const HONHAAR_GUIDE: GuideArticle = {
       heading: "How to Apply Step-by-Step on Official Honhaar Portal",
       urduNote: "آن لائن اپلائی کرنے کا مکمل اور آسان طریقہ",
       paragraphs: [
-        "For your privacy and security, HonhaarBikeUpdate.com never asks for your CNIC or portal password. Follow these safe steps directly on the official government website:",
+        "For your privacy and security, Honhaar Ebikes.com never asks for your CNIC or portal password. Follow these safe steps directly on the official government website:",
       ],
       bullets: [
         "Step 1: Visit the official portal at honhaarscholarship.punjabhec.gov.pk.",
@@ -164,7 +164,7 @@ export const EBIKE_GUIDE: GuideArticle = {
   slug: "/e-bike-scheme-phase-3",
   title: "CM Punjab E-Bike Scheme Phase 3 – December 2026 Distribution, Installment Plan & Status Check",
   urduTitle: "سی ایم پنجاب ای بائیک سکیم فیز 3: دسمبر 2026 اپڈیٹ، اقساط اور سٹیٹس چیک کرنے کا طریقہ",
-  metaTitle: "CM Punjab E-Bike Scheme Phase 3 | December 2026 Update & Status Check - HonhaarBikeUpdate",
+  metaTitle: "CM Punjab E-Bike Scheme Phase 3 | December 2026 Update & Status Check - Honhaar Ebikes",
   metaDescription:
     "CM Punjab E-Bike Scheme Phase 3 December 2026 update: 100,000 bikes, Rs 199,000 price, Rs 90,000 subsidy, Rs 3,028 monthly installment, and CNIC status check guide.",
   author: "Sargodha Student Team",
@@ -252,9 +252,9 @@ export const EBIKE_GUIDE: GuideArticle = {
         "Female students enrolled in Punjab universities/colleges have a dedicated quota in the E-Bike Scheme. Select the 'Female / Electric Scooty' option when registering on bikes.punjab.gov.pk.",
     },
     {
-      question: "Can I check my E-Bike status on HonhaarBikeUpdate.com?",
+      question: "Can I check my E-Bike status on Honhaar Ebikes.com?",
       answer:
-        "HonhaarBikeUpdate.com is an informational portal only. We provide a step-by-step guide and direct safe link to bikes.punjab.gov.pk — we never store your CNIC or ask for your official portal password.",
+        "Honhaar Ebikes.com is an informational portal only. We provide a step-by-step guide and direct safe link to bikes.punjab.gov.pk — we never store your CNIC or ask for your official portal password.",
     },
   ],
 };

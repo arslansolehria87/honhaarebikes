@@ -5,9 +5,9 @@ import { Card, CardContent } from "@/components/ui/card";
 import { SITE_CONFIG } from "@/data/schemes";
 
 export const metadata: Metadata = {
-  title: "About Us - HonhaarBikeUpdate",
+  title: "About Us - Honhaar Ebikes",
   description:
-    "Learn about HonhaarBikeUpdate.com, created by a 6th-semester University of Sargodha student to help Pakistani students with accurate government scheme guides.",
+    "Learn about Honhaar Ebikes.com, created by a 6th-semester University of Sargodha student to help Pakistani students with accurate government scheme guides.",
   alternates: {
     canonical: "/about-us",
   },
