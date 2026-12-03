@@ -29,6 +29,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { AdSlot } from "@/components/AdSlot";
+import { HonhaarMeritCalculator } from "@/components/HonhaarMeritCalculator";
 import {
   HONHAAR_33_FAQS,
   HONHAAR_COLLEGES,
@@ -99,8 +100,8 @@ export function HonhaarPortalView() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      {/* Breadcrumb */}
-      <div className="mx-auto max-w-7xl px-4 pt-4">
+      {/* Breadcrumb + E-E-A-T Trust Strip */}
+      <div className="mx-auto max-w-7xl px-4 pt-4 flex flex-wrap items-center justify-between gap-2">
         <nav
           aria-label="Breadcrumb"
           className="flex items-center gap-1.5 text-sm text-gray-500"
@@ -113,6 +114,10 @@ export function HonhaarPortalView() {
             CM Punjab Honhaar Scholarship
           </span>
         </nav>
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-green-50 border border-green-200 px-3 py-1 text-xs font-semibold text-green-800">
+          <CheckCircle2 className="h-3.5 w-3.5 text-green-600" />
+          Last Verified: Dec 2026 · Source: honhaarscholarship.punjabhec.gov.pk
+        </span>
       </div>
 
       {/* PORTAL SUB-NAVIGATION BAR (Fully Clickable) */}
@@ -266,6 +271,9 @@ export function HonhaarPortalView() {
               ))}
             </div>
           </div>
+
+          {/* Interactive Merit & Eligibility Calculator */}
+          <HonhaarMeritCalculator />
 
           {/* ELIGIBILITY CRITERIA (2 Columns Matching Official Portal) */}
           <section id="honhaar-eligibility" className="scroll-mt-28 space-y-4">

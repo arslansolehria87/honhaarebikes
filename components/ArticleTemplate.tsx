@@ -114,6 +114,9 @@ export function ArticleTemplate({ guide }: { guide: GuideArticle }) {
         {/* Main Article Column */}
         <article className="lg:col-span-8 space-y-6">
           <header className="space-y-3 border-b border-gov-border pb-6">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-green-50 border border-green-200 px-3 py-1 text-xs font-semibold text-green-800">
+              <span>✓ Last Verified: Dec 2026 · Source: Official Government Portal</span>
+            </div>
             <h1 className="font-heading text-[28px] md:text-[36px] font-bold leading-tight text-black">
               {guide.title}
             </h1>

@@ -7,6 +7,7 @@ import { BreakingTicker } from "@/components/BreakingTicker";
 import { Footer } from "@/components/Footer";
 import { Toaster } from "@/components/ui/toaster";
 import { CookieBanner } from "@/components/CookieBanner";
+import { WhatsAppShareBar } from "@/components/WhatsAppShareBar";
 import { SITE_CONFIG } from "@/data/schemes";
 
 const poppins = Poppins({
@@ -101,6 +102,7 @@ export default function RootLayout({
         <BreakingTicker />
         <main className="flex-1">{children}</main>
         <Footer />
+        <WhatsAppShareBar />
         <CookieBanner />
         <Toaster />
       </body>

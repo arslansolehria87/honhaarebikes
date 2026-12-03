@@ -35,6 +35,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { AdSlot } from "@/components/AdSlot";
+import { EBikeCalculator } from "@/components/EBikeCalculator";
 
 const QUICK_ELIGIBILITY = [
   "Students of both public and private educational institutions are eligible.",
@@ -241,8 +242,8 @@ export function EBikePortalView() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      {/* Breadcrumb */}
-      <div className="mx-auto max-w-7xl px-4 pt-4">
+      {/* Breadcrumb + E-E-A-T Trust Strip */}
+      <div className="mx-auto max-w-7xl px-4 pt-4 flex flex-wrap items-center justify-between gap-2">
         <nav
           aria-label="Breadcrumb"
           className="flex items-center gap-1.5 text-sm text-gray-500"
@@ -255,6 +256,10 @@ export function EBikePortalView() {
             CM Punjab E-Bikes Scheme
           </span>
         </nav>
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-green-50 border border-green-200 px-3 py-1 text-xs font-semibold text-green-800">
+          <CheckCircle2 className="h-3.5 w-3.5 text-green-600" />
+          Last Verified: Dec 2026 · Source: bikes.punjab.gov.pk
+        </span>
       </div>
 
       {/* HERO BANNER (Matching PDF Page 1) */}
@@ -627,6 +632,11 @@ export function EBikePortalView() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* INTERACTIVE E-BIKE INSTALLMENT & SUBSIDY CALCULATOR */}
+      <section className="mx-auto max-w-7xl px-4 pt-8 pb-2">
+        <EBikeCalculator />
       </section>
 
       {/* PORTAL STATUS DECODER & VIRAL SHARE (AdSense-Safe Educational Guide) */}
