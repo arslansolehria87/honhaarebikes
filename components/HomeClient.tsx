@@ -81,17 +81,17 @@ export function HomeClient() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {/* Left Hero Card: Honhaar Scholarship 2026 */}
           <motion.div
-            whileHover={{ y: -4 }}
-            transition={{ duration: 0.2 }}
+            whileHover={{ y: -7 }}
+            transition={{ duration: 0.25 }}
             className="h-full"
           >
-            <Card className="flex h-full flex-col overflow-hidden border-2 border-gov-primary/15 shadow-md">
-              <div className="relative h-56 w-full bg-gov-primary/10">
+            <Card className="group flex h-full flex-col overflow-hidden border-2 border-gov-primary/15 shadow-md">
+              <div className="relative h-56 w-full overflow-hidden bg-gov-primary/10">
                 <Image
                   src="/images/honhaar-scholarship.jpg"
                   alt="Honhaar Scholarship 2026 Pakistani university students happy"
                   fill
-                  className="object-cover"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
                   priority
                 />
                 <div className="absolute left-3 top-3">
@@ -129,17 +129,17 @@ export function HomeClient() {
 
           {/* Right Hero Card: CM Punjab E-Bike Scheme Phase 3 */}
           <motion.div
-            whileHover={{ y: -4 }}
-            transition={{ duration: 0.2 }}
+            whileHover={{ y: -7 }}
+            transition={{ duration: 0.25 }}
             className="h-full"
           >
-            <Card className="flex h-full flex-col overflow-hidden border-2 border-gov-primary/15 shadow-md">
-              <div className="relative h-56 w-full bg-gov-primary/10">
+            <Card className="group flex h-full flex-col overflow-hidden border-2 border-gov-primary/15 shadow-md">
+              <div className="relative h-56 w-full overflow-hidden bg-gov-primary/10">
                 <Image
                   src="/images/ebike-scooty.jpg"
                   alt="CM Punjab E-Bike Scheme Phase 3 Pink and Black Electric Scooty"
                   fill
-                  className="object-cover"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
                   priority
                 />
                 <div className="absolute left-3 top-3">
@@ -263,15 +263,15 @@ export function HomeClient() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.25, delay: index * 0.04 }}
-              whileHover={{ y: -3 }}
+              whileHover={{ y: -7 }}
             >
-              <Card className="flex h-full flex-col overflow-hidden shadow-sm hover:shadow-md transition-shadow">
-                <div className="relative h-48 w-full bg-gov-surface">
+              <Card className="group flex h-full flex-col overflow-hidden shadow-sm">
+                <div className="relative h-48 w-full overflow-hidden bg-gov-surface">
                   <Image
                     src={scheme.image}
                     alt={scheme.imageAlt}
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
                 </div>
