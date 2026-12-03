@@ -22,6 +22,8 @@ import {
   Bike,
   Factory,
   Monitor,
+  Clock,
+  Share2,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -623,6 +625,106 @@ export function EBikePortalView() {
                 Available Colors: Pink &amp; Black
               </span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PORTAL STATUS DECODER & VIRAL SHARE (AdSense-Safe Educational Guide) */}
+      <section className="mx-auto max-w-7xl px-4 py-8">
+        <div className="rounded-2xl border-2 border-gov-primary/15 bg-gov-surface/50 p-6 md:p-8 space-y-6">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider text-gov-secondary">
+                APPLICATION DASHBOARD GUIDE
+              </p>
+              <h2 className="font-heading text-2xl font-bold text-black border-l-4 border-gov-primary pl-3 mt-1">
+                Portal Status Decoder (<span className="text-gov-primary">Verified vs Pending</span>)
+              </h2>
+              <p className="text-sm text-gov-text mt-1.5">
+                Official portal par login karne ke baad aapko jo statuses nazar aate hain, unka asal matlab aur agla qadam yahan samjhein:
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2.5 shrink-0">
+              <Button asChild size="sm">
+                <a
+                  href="https://bikes.punjab.gov.pk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open bikes.punjab.gov.pk
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              </Button>
+              <Button asChild size="sm" variant="outline">
+                <a
+                  href="https://wa.me/?text=CM%20Punjab%20E-Bike%20Phase%203%20Status%20Check%20Guide%20%26%20Bank%20Pending%20Solution%20dekhein%3A%20https%3A%2F%2Fhonhaarebikes.vercel.app%2Fe-bike-scheme-phase-3%2F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Share2 className="h-4 w-4 text-gov-primary" />
+                  Share on WhatsApp
+                </a>
+              </Button>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <Card className="border border-green-200 bg-white">
+              <CardContent className="p-5 space-y-2">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold uppercase text-gray-500">
+                    License Verification
+                  </span>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-bold text-green-700">
+                    <CheckCircle2 className="h-3.5 w-3.5" /> Verified
+                  </span>
+                </div>
+                <p className="text-sm font-semibold text-black">
+                  Driving / Learner License Approved
+                </p>
+                <p className="text-xs text-gray-600 leading-relaxed">
+                  Aapka valid driving license, learner permit ya juvenile permit Punjab Police / DLIMS database se match ho chuka hai. Is stage par koi mazeed action zaroori nahi.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border border-green-200 bg-white">
+              <CardContent className="p-5 space-y-2">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold uppercase text-gray-500">
+                    Student Bonafide
+                  </span>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-bold text-green-700">
+                    <CheckCircle2 className="h-3.5 w-3.5" /> Verified
+                  </span>
+                </div>
+                <p className="text-sm font-semibold text-black">
+                  University / College Confirmation
+                </p>
+                <p className="text-xs text-gray-600 leading-relaxed">
+                  Aapke educational institute ne tasdeeq kar di hai ke aap regular enrolled student hain. Ab aapka case Bank of Punjab (BOP) verification ke liye aagay bhej diya gaya hai.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border border-amber-200 bg-white">
+              <CardContent className="p-5 space-y-2">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold uppercase text-gray-500">
+                    Bank Status
+                  </span>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-amber-700">
+                    <Clock className="h-3.5 w-3.5" /> Pending
+                  </span>
+                </div>
+                <p className="text-sm font-semibold text-black">
+                  BOP Guarantor &amp; Credit Check
+                </p>
+                <p className="text-xs text-gray-600 leading-relaxed">
+                  Bank of Punjab (BOP) aapke guarantor ki income aur SIM ownership verify kar raha hai. Guarantor ka mobile number active rakhein aur kisi bhi BOP verification call/SMS ko miss na karein.
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
