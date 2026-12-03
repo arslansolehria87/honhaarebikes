@@ -26,6 +26,7 @@ export interface GuideArticle {
   readingTime: string;
   officialPortalUrl: string;
   officialPortalLabel: string;
+  image?: string;
   overview: {
     label: string;
     value: string;

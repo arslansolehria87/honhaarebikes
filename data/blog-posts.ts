@@ -5,6 +5,7 @@ export interface BlogPost {
   title: string;
   urduTitle: string;
   category: "Education" | "Transport" | "Housing" | "Agriculture & Welfare";
+  image: string;
   excerpt: string;
   metaTitle: string;
   metaDescription: string;
@@ -20,6 +21,7 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "honhaar-scholarship-affidavit-and-merit-formula-guide",
+    image: "/images/honhaar-scholarship.jpg",
     title: "Honhaar Scholarship 2026: How 30% Matric + 70% Inter Merit & E-Stamp Affidavit Work",
     urduTitle: "ہونہار سکالرشپ 2026: میٹرک 30٪ اور انٹر 70٪ میرٹ فارمولا اور ای سٹامپ حلف نامہ کی مکمل تفصیل",
     category: "Education",
@@ -75,6 +77,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "cm-punjab-ebike-phase-3-december-distribution-and-juvenile-license",
+    image: "/images/ebike-scooty.jpg",
     title: "CM Punjab E-Bike Scheme Phase 3: December 2026 Delivery, BOP Financing & Juvenile License",
     urduTitle: "سی ایم پنجاب ای بائیک سکیم فیز 3: دسمبر 2026 تقسیم، بینک آف پنجاب قسط اور جووینائل لائسنس",
     category: "Transport",
@@ -130,6 +133,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "punjab-rashan-card-nigehban-program-2026-pser-guide",
+    image: "/images/bisp-8171.jpg",
     title: "Punjab Rashan Card & Nigehban Program 2026 – PSER Registration & Monthly Subsidy Guide",
     urduTitle: "پنجاب راشن کارڈ اور نگہبان پروگرام 2026: PSER رجسٹریشن اور ماہانہ سبسڈی کی مکمل تفصیل",
     category: "Agriculture & Welfare",
@@ -181,6 +185,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "apni-chhat-apna-ghar-pmt-score-and-installment-plan",
+    image: "/images/apni-chhat.jpg",
     title: "Apni Chhat Apna Ghar Phase 2: PMT Score Check, 5 Marla Plot Rules & Loan Repayment",
     urduTitle: "اپنی چھت اپنا گھر فیز 2: PMT سکور، 5 مرلہ پلاٹ کی شرائط اور ماہانہ قسط کا حساب",
     category: "Housing",
@@ -228,6 +233,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "pm-youth-laptop-scheme-specs-and-cgpa-calculation",
+    image: "/images/laptop-scheme.jpg",
     title: "PM Youth Laptop Scheme 2026: Expected Laptop Specs, CGPA Criteria & Focal Person Verification",
     urduTitle: "وزیراعظم یوتھ لیپ ٹاپ سکیم 2026: لیپ ٹاپ سپیسیفیکیشنز، CGPA معیار اور تصدیق",
     category: "Education",
@@ -265,6 +271,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "kisan-card-and-green-tractor-scheme-punjab-2026",
+    image: "/images/kisan-tractor.jpg",
     title: "Maryam Nawaz Kisan Card & Green Tractor Scheme 2026: Rs 10 Lakh Subsidy & Seed Loans",
     urduTitle: "مریم نواز کسان کارڈ اور گرین ٹریکٹر سکیم 2026: 10 لاکھ سبسڈی اور بلاسود زرعی قرضہ",
     category: "Agriculture & Welfare",
@@ -301,6 +308,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "punjab-himmat-card-and-bewa-sahara-card-2026",
+    image: "/images/bisp-8171.jpg",
     title: "CM Punjab Himmat Card & Bewa Sahara Card 2026: Quarterly Stipend & Verification Guide",
     urduTitle: "سی ایم پنجاب ہمت کارڈ اور بیوہ سہارا کارڈ 2026: سہ ماہی وظیفہ اور رجسٹریشن کا طریقہ",
     category: "Agriculture & Welfare",
@@ -337,6 +345,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "cm-punjab-dhee-rani-programme-2026-guide",
+    image: "/images/apni-chhat.jpg",
     title: "CM Punjab Dhee Rani Programme 2026: Rs 100,000 Salami Grant & Online Apply Guide",
     urduTitle: "وزیر اعلیٰ پنجاب دھی رانی پروگرام 2026: ایک لاکھ روپے سلامی اور آن لائن اپلائی کا طریقہ",
     category: "Agriculture & Welfare",
@@ -375,6 +384,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-spot-fake-sarkari-scheme-websites-in-pakistan",
+    image: "/images/honhaar-scholarship.jpg",
     title: "How Pakistani Students Can Spot Fake Scholarship & E-Bike Websites (Safety Guide 2026)",
     urduTitle: "جعلی سرکاری سکیم ویب سائٹس اور فراڈ سے بچنے کا طریقہ (طلبہ کے لیے حفاظتی گائیڈ)",
     category: "Education",

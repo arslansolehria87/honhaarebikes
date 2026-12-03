@@ -323,26 +323,46 @@ export function HomeClient() {
             View All {BLOG_POSTS.length} Articles <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {BLOG_POSTS.slice(0, 3).map((post) => (
-            <Card key={post.slug} className="flex flex-col justify-between">
-              <CardHeader className="pb-2">
-                <Badge variant="outline" className="w-fit mb-1">
-                  {post.category}
-                </Badge>
-                <CardTitle className="text-base leading-snug">{post.title}</CardTitle>
-              </CardHeader>
-              <CardContent className="flex-1">
-                <p className="text-xs text-gov-text line-clamp-3">{post.excerpt}</p>
-              </CardContent>
-              <CardFooter>
-                <Button asChild variant="outline" size="sm" className="w-full">
-                  <Link href={`/blog/${post.slug}`}>
-                    Read Article <ArrowRight className="h-3.5 w-3.5" />
-                  </Link>
-                </Button>
-              </CardFooter>
-            </Card>
+            <motion.div
+              key={post.slug}
+              whileHover={{ y: -6 }}
+              transition={{ duration: 0.25 }}
+              className="h-full"
+            >
+              <Link href={`/blog/${post.slug}`} className="group block h-full">
+                <Card className="flex h-full flex-col justify-between overflow-hidden border border-gov-border/80 bg-white shadow-sm transition-all duration-300 group-hover:border-gov-primary/40 group-hover:shadow-xl">
+                  <div className="relative aspect-[16/9] w-full overflow-hidden bg-gov-primary/10">
+                    <Image
+                      src={post.image}
+                      alt={post.title}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+                    <div className="absolute left-3 top-3">
+                      <Badge className="bg-white/95 text-gov-primary shadow-sm">
+                        {post.category}
+                      </Badge>
+                    </div>
+                  </div>
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-base leading-snug text-black transition-colors group-hover:text-gov-primary">
+                      {post.title}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="flex-1">
+                    <p className="text-xs text-gov-text line-clamp-3">{post.excerpt}</p>
+                  </CardContent>
+                  <CardFooter>
+                    <Button variant="outline" size="sm" className="w-full group-hover:bg-gov-primary group-hover:text-white transition-colors">
+                      Read Article <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                    </Button>
+                  </CardFooter>
+                </Card>
+              </Link>
+            </motion.div>
           ))}
         </div>
       </section>

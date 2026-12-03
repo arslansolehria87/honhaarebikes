@@ -43,6 +43,7 @@ export default function BlogPostPage({
     readingTime: post.readingTime,
     officialPortalUrl: post.officialPortalUrl,
     officialPortalLabel: post.officialPortalLabel,
+    image: post.image,
     overview: post.overview,
     sections: post.sections,
     faqs: post.faqs,

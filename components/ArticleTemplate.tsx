@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ChevronRight,
   Clock,
@@ -140,6 +141,17 @@ export function ArticleTemplate({ guide }: { guide: GuideArticle }) {
                 {guide.readingTime}
               </span>
             </div>
+            {guide.image && (
+              <div className="relative mt-4 aspect-[16/9] w-full overflow-hidden rounded-xl border border-gov-border shadow-sm">
+                <Image
+                  src={guide.image}
+                  alt={guide.title}
+                  fill
+                  className="object-cover"
+                  priority
+                />
+              </div>
+            )}
           </header>
 
           {/* Table of Contents (Shadcn Accordion) */}

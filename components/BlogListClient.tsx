@@ -2,6 +2,8 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
+import { motion } from "framer-motion";
 import { ArrowRight, Calendar, ChevronRight, Clock, Search } from "lucide-react";
 import { BLOG_POSTS } from "@/data/blog-posts";
 import { Badge } from "@/components/ui/badge";
@@ -69,7 +71,7 @@ export function BlogListClient() {
               onClick={() => setCategory(cat)}
               className={`rounded-full px-4 py-1.5 text-sm font-semibold transition-colors ${
                 category === cat
-                  ? "bg-gov-primary text-white"
+                  ? "bg-gov-primary text-white shadow-sm"
                   : "border border-gov-border bg-gov-surface text-gov-text hover:bg-gray-200"
               }`}
             >
@@ -89,38 +91,63 @@ export function BlogListClient() {
         </div>
       </div>
 
-      {/* Blog Cards Grid */}
+      {/* Animated Floating Blog Cards Grid */}
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((post) => (
-          <Card key={post.slug} className="flex flex-col justify-between hover:shadow-md transition-shadow">
-            <CardHeader className="space-y-2 pb-2">
-              <div className="flex items-center justify-between gap-2">
-                <Badge variant="outline">{post.category}</Badge>
-                <span className="flex items-center gap-1 text-xs text-gray-500">
-                  <Clock className="h-3.5 w-3.5" />
-                  {post.readingTime}
-                </span>
-              </div>
-              <CardTitle className="text-lg leading-snug">{post.title}</CardTitle>
-              <p dir="rtl" className="font-urdu text-sm text-gov-primary leading-loose">
-                {post.urduTitle}
-              </p>
-            </CardHeader>
-            <CardContent className="flex-1 space-y-3">
-              <p className="text-sm text-gov-text line-clamp-3">{post.excerpt}</p>
-              <p className="flex items-center gap-1.5 text-xs text-gray-500">
-                <Calendar className="h-3.5 w-3.5" />
-                {post.date}
-              </p>
-            </CardContent>
-            <CardFooter>
-              <Button asChild className="w-full">
-                <Link href={`/blog/${post.slug}`}>
-                  Read Full Article <ArrowRight className="h-4 w-4" />
-                </Link>
-              </Button>
-            </CardFooter>
-          </Card>
+        {filtered.map((post, idx) => (
+          <motion.div
+            key={post.slug}
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.35, delay: Math.min(idx * 0.05, 0.3) }}
+            whileHover={{ y: -8 }}
+            className="h-full"
+          >
+            <Link href={`/blog/${post.slug}`} className="group block h-full">
+              <Card className="flex h-full flex-col justify-between overflow-hidden border border-gov-border/80 bg-white shadow-sm transition-all duration-300 group-hover:border-gov-primary/40 group-hover:shadow-xl">
+                <div className="relative aspect-[16/9] w-full overflow-hidden bg-gov-primary/10">
+                  <Image
+                    src={post.image}
+                    alt={post.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
+                  <div className="absolute left-3 top-3">
+                    <Badge className="bg-white/95 text-gov-primary shadow-sm backdrop-blur-sm">
+                      {post.category}
+                    </Badge>
+                  </div>
+                  <div className="absolute bottom-2.5 right-3 flex items-center gap-1 rounded-full bg-black/65 px-2.5 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm">
+                    <Clock className="h-3 w-3 text-gov-gold" />
+                    {post.readingTime}
+                  </div>
+                </div>
+
+                <CardHeader className="space-y-2 pb-2">
+                  <CardTitle className="text-lg leading-snug text-black transition-colors group-hover:text-gov-primary">
+                    {post.title}
+                  </CardTitle>
+                  <p dir="rtl" className="font-urdu text-sm text-gov-primary leading-loose">
+                    {post.urduTitle}
+                  </p>
+                </CardHeader>
+
+                <CardContent className="flex-1 space-y-3">
+                  <p className="text-sm text-gov-text line-clamp-3">{post.excerpt}</p>
+                  <p className="flex items-center gap-1.5 text-xs text-gray-500">
+                    <Calendar className="h-3.5 w-3.5" />
+                    {post.date}
+                  </p>
+                </CardContent>
+
+                <CardFooter>
+                  <Button className="w-full group-hover:bg-gov-secondary transition-colors">
+                    Read Full Article <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </CardFooter>
+              </Card>
+            </Link>
+          </motion.div>
         ))}
       </div>
     </div>
