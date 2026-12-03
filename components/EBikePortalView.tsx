@@ -477,7 +477,7 @@ export function EBikePortalView() {
             {APPLY_STEPS.map((item) => (
               <div
                 key={item.step}
-                className="rounded-xl border border-white/15 bg-white/10 p-4 flex flex-col justify-between"
+                className="rounded-xl border border-white/15 bg-white/10 p-4 flex flex-col justify-between transition-all duration-300 ease-out hover:-translate-y-1.5 hover:bg-white/15 hover:border-gov-gold/60 hover:shadow-xl cursor-default"
               >
                 <div>
                   <span className="inline-block rounded bg-white/15 px-2.5 py-0.5 text-xs font-semibold text-gov-gold mb-2">
@@ -493,7 +493,7 @@ export function EBikePortalView() {
               </div>
             ))}
 
-            <div className="flex items-center justify-center rounded-xl border border-dashed border-white/25 bg-white/5 p-4">
+            <div className="flex items-center justify-center rounded-xl border border-dashed border-white/25 bg-white/5 p-4 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:bg-white/10 hover:border-gov-gold/60 hover:shadow-xl">
               <Button asChild variant="gold" size="sm" className="w-full">
                 <a
                   href="https://bikes.punjab.gov.pk/"

@@ -831,7 +831,7 @@ export function HonhaarPortalView() {
               <AccordionItem
                 key={item.id}
                 value={item.id}
-                className="rounded-xl border border-gov-border bg-white px-5"
+                className="rounded-xl border border-gov-border bg-white px-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-gov-primary/40 hover:shadow-md"
               >
                 <AccordionTrigger>
                   <span className="flex items-center gap-3 text-left">
@@ -856,30 +856,51 @@ export function HonhaarPortalView() {
               <h2 className="font-heading text-2xl font-bold text-gov-primary">
                 How to Apply Step-by-Step (Official PHEC Portal)
               </h2>
-              <ol className="space-y-3 list-decimal pl-5 text-sm sm:text-base text-gov-text">
-                <li>
-                  Visit the official PHEC portal:{" "}
-                  <strong>honhaarscholarship.punjabhec.gov.pk</strong>.
-                </li>
-                <li>
-                  Click Register and create your account using your CNIC/B-Form,
-                  email, and active mobile number.
-                </li>
-                <li>
-                  Complete <strong>01 Personal Details</strong>,{" "}
-                  <strong>02 Educational Details</strong>, and{" "}
-                  <strong>03 Socio-Economic Details</strong>.
-                </li>
-                <li>
-                  Upload clear scans of CNIC, Punjab Domicile, Matric/FSc
-                  Result Cards, University Admission Letter, and E-Stamp Income
-                  Affidavit.
-                </li>
-                <li>
-                  Submit online (100% free — no application fee) and track
-                  scrutiny status on your dashboard.
-                </li>
-              </ol>
+              <div className="grid grid-cols-1 gap-3">
+                {[
+                  {
+                    step: "Step 1",
+                    text: (
+                      <>
+                        Visit the official PHEC portal:{" "}
+                        <strong>honhaarscholarship.punjabhec.gov.pk</strong>.
+                      </>
+                    ),
+                  },
+                  {
+                    step: "Step 2",
+                    text: "Click Register and create your account using your CNIC/B-Form, email, and active mobile number.",
+                  },
+                  {
+                    step: "Step 3",
+                    text: (
+                      <>
+                        Complete <strong>01 Personal Details</strong>,{" "}
+                        <strong>02 Educational Details</strong>, and{" "}
+                        <strong>03 Socio-Economic Details</strong>.
+                      </>
+                    ),
+                  },
+                  {
+                    step: "Step 4",
+                    text: "Upload clear scans of CNIC, Punjab Domicile, Matric/FSc Result Cards, University Admission Letter, and E-Stamp Income Affidavit.",
+                  },
+                  {
+                    step: "Step 5",
+                    text: "Submit online (100% free — no application fee) and track scrutiny status on your dashboard.",
+                  },
+                ].map((s) => (
+                  <div
+                    key={s.step}
+                    className="flex items-start gap-3 rounded-xl border border-gov-border bg-gov-surface/40 p-4 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-gov-primary/40 hover:bg-white hover:shadow-md"
+                  >
+                    <span className="shrink-0 rounded-md bg-gov-primary px-2.5 py-1 text-xs font-bold text-white">
+                      {s.step}
+                    </span>
+                    <p className="text-sm sm:text-base text-gov-text">{s.text}</p>
+                  </div>
+                ))}
+              </div>
 
               <div className="rounded-xl border border-gov-primary/20 bg-green-50/70 p-5 space-y-3">
                 <h3 className="font-heading text-lg font-bold text-gov-primary">
