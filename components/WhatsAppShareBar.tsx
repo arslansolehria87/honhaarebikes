@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import { MessageCircle } from "lucide-react";
 
 export function WhatsAppShareBar() {
-  const [shareUrl, setShareUrl] = useState("https://honhaarebikes.vercel.app/");
+  const [shareUrl, setShareUrl] = useState("https://www.honhaarebikes.com/");
   const [pageTitle, setPageTitle] = useState(
     "Punjab & Pakistan Government Schemes 2026"
   );

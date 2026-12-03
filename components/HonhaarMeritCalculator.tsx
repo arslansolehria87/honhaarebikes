@@ -46,7 +46,7 @@ export function HonhaarMeritCalculator() {
   const shareText = encodeURIComponent(
     `Maine CM Punjab Honhaar Scholarship 2026 par apna Merit Score (${meritScore.toFixed(
       2
-    )}%) check kar liya hai! Apna merit aur eligibility yahan 1 click me check karein: https://honhaarebikes.vercel.app/honhaar-scholarship-2026/`
+    )}%) check kar liya hai! Apna merit aur eligibility yahan 1 click me check karein: https://www.honhaarebikes.com/honhaar-scholarship-2026/`
   );
 
   return (

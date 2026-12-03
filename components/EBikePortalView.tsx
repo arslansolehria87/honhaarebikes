@@ -36,6 +36,7 @@ import {
 } from "@/components/ui/accordion";
 import { AdSlot } from "@/components/AdSlot";
 import { EBikeCalculator } from "@/components/EBikeCalculator";
+import { RejectionShield } from "@/components/RejectionShield";
 
 const QUICK_ELIGIBILITY = [
   "Students of both public and private educational institutions are eligible.",
@@ -635,8 +636,9 @@ export function EBikePortalView() {
       </section>
 
       {/* INTERACTIVE E-BIKE INSTALLMENT & SUBSIDY CALCULATOR */}
-      <section className="mx-auto max-w-7xl px-4 pt-8 pb-2">
+      <section className="mx-auto max-w-7xl px-4 pt-8 pb-2 space-y-8">
         <EBikeCalculator />
+        <RejectionShield />
       </section>
 
       {/* PORTAL STATUS DECODER & VIRAL SHARE (AdSense-Safe Educational Guide) */}
@@ -667,7 +669,7 @@ export function EBikePortalView() {
               </Button>
               <Button asChild size="sm" variant="outline">
                 <a
-                  href="https://wa.me/?text=CM%20Punjab%20E-Bike%20Phase%203%20Status%20Check%20Guide%20%26%20Bank%20Pending%20Solution%20dekhein%3A%20https%3A%2F%2Fhonhaarebikes.vercel.app%2Fe-bike-scheme-phase-3%2F"
+                  href="https://wa.me/?text=CM%20Punjab%20E-Bike%20Phase%203%20Status%20Check%20Guide%20%26%20Bank%20Pending%20Solution%20dekhein%3A%20https%3A%2F%2Fwww.honhaarebikes.com%2Fe-bike-scheme-phase-3%2F"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

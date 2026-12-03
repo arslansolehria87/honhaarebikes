@@ -31,7 +31,7 @@ export function EBikeCalculator() {
   const shareText = encodeURIComponent(
     `CM Punjab E-Bike Phase 3 Plan: ${
       isElectric ? "Electric Bike" : "Petrol Bike"
-    } sirf Rs. ${monthlyInstallment.toLocaleString()}/month (${months} months, 0% markup)! Apna plan yahan check karein: https://honhaarebikes.vercel.app/e-bike-scheme-phase-3/`
+    } sirf Rs. ${monthlyInstallment.toLocaleString()}/month (${months} months, 0% markup)! Apna plan yahan check karein: https://www.honhaarebikes.com/e-bike-scheme-phase-3/`
   );
 
   return (

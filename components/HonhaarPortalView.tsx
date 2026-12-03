@@ -30,6 +30,7 @@ import {
 } from "@/components/ui/accordion";
 import { AdSlot } from "@/components/AdSlot";
 import { HonhaarMeritCalculator } from "@/components/HonhaarMeritCalculator";
+import { AffidavitGenerator } from "@/components/AffidavitGenerator";
 import {
   HONHAAR_33_FAQS,
   HONHAAR_COLLEGES,
@@ -274,6 +275,9 @@ export function HonhaarPortalView() {
 
           {/* Interactive Merit & Eligibility Calculator */}
           <HonhaarMeritCalculator />
+
+          {/* 1-Click E-Stamp Income Affidavit Draft Generator */}
+          <AffidavitGenerator />
 
           {/* ELIGIBILITY CRITERIA (2 Columns Matching Official Portal) */}
           <section id="honhaar-eligibility" className="scroll-mt-28 space-y-4">
