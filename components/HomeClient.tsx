@@ -88,7 +88,7 @@ export function HomeClient() {
             <Card className="flex h-full flex-col overflow-hidden border-2 border-gov-primary/15 shadow-md">
               <div className="relative h-56 w-full bg-gov-primary/10">
                 <Image
-                  src="/images/honhaar-scholarship.svg"
+                  src="/images/honhaar-scholarship.jpg"
                   alt="Honhaar Scholarship 2026 Pakistani university students happy"
                   fill
                   className="object-cover"

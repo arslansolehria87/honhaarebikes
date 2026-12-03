@@ -210,7 +210,7 @@ export function HonhaarPortalView() {
             <div className="lg:col-span-5">
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-white/20 bg-white/10">
                 <Image
-                  src="/images/honhaar-scholarship.svg"
+                  src="/images/honhaar-scholarship.jpg"
                   alt="CM Punjab Honhaar Scholarship 2026 Undergraduate Program"
                   fill
                   className="object-cover"
