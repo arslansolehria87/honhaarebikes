@@ -104,22 +104,27 @@ export function BlogListClient() {
           >
             <Link href={`/blog/${post.slug}`} className="group block h-full">
               <Card className="flex h-full flex-col justify-between overflow-hidden border border-gov-border/80 bg-white shadow-sm transition-all duration-300 group-hover:border-gov-primary/40 group-hover:shadow-xl">
-                <div className="relative aspect-[16/9] w-full overflow-hidden bg-gov-primary/10">
+                <div className="relative aspect-[16/9] w-full overflow-hidden border-b-2 border-gov-primary/20 bg-gov-primary/10">
                   <Image
                     src={post.image}
                     alt={post.title}
                     fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
-                  <div className="absolute left-3 top-3">
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-black/10" />
+                  <div className="absolute left-3 top-3 flex items-center gap-1.5">
                     <Badge className="bg-white/95 text-gov-primary shadow-sm backdrop-blur-sm">
                       {post.category}
                     </Badge>
                   </div>
-                  <div className="absolute bottom-2.5 right-3 flex items-center gap-1 rounded-full bg-black/65 px-2.5 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm">
+                  <div className="absolute right-3 top-3 flex items-center gap-1 rounded-full bg-black/65 px-2.5 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm">
                     <Clock className="h-3 w-3 text-gov-gold" />
                     {post.readingTime}
+                  </div>
+                  <div className="absolute inset-x-3 bottom-2.5">
+                    <p className="line-clamp-1 text-xs font-bold tracking-tight text-white drop-shadow-sm">
+                      {post.title}
+                    </p>
                   </div>
                 </div>
 

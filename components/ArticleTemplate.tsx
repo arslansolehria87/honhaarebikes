@@ -142,14 +142,33 @@ export function ArticleTemplate({ guide }: { guide: GuideArticle }) {
               </span>
             </div>
             {guide.image && (
-              <div className="relative mt-4 aspect-[16/9] w-full overflow-hidden rounded-xl border border-gov-border shadow-sm">
+              <div className="group relative mt-4 aspect-[16/9] sm:aspect-[16/8] w-full overflow-hidden rounded-2xl border border-gov-border/80 bg-gov-primary/10 shadow-md">
                 <Image
                   src={guide.image}
                   alt={guide.title}
                   fill
-                  className="object-cover"
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
                   priority
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/10" />
+                <div className="absolute left-3.5 top-3.5 flex items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-gov-primary/95 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-white shadow-sm backdrop-blur-sm">
+                    <span className="h-1.5 w-1.5 rounded-full bg-gov-gold" />
+                    2026 Verified Guide
+                  </span>
+                </div>
+                <div className="absolute right-3.5 top-3.5 hidden sm:flex items-center gap-1 rounded-full bg-black/60 px-3 py-1 text-[11px] font-medium text-white backdrop-blur-sm">
+                  <Clock className="h-3 w-3 text-gov-gold" />
+                  {guide.readingTime}
+                </div>
+                <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
+                  <p className="line-clamp-1 font-heading text-sm sm:text-base font-bold text-white drop-shadow-sm">
+                    {guide.title}
+                  </p>
+                  <p className="mt-0.5 text-[11px] sm:text-xs font-medium text-gray-200/90">
+                    {guide.officialPortalLabel} · {SITE_CONFIG.domain}
+                  </p>
+                </div>
               </div>
             )}
           </header>
