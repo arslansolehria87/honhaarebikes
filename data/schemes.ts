@@ -28,7 +28,7 @@ export interface SchemeItem {
 export const SITE_CONFIG = {
   name: "Honhaar Ebikes",
   domain: "Honhaar Ebikes.com",
-  url: "https://honhaarebikes.com",
+  url: "https://www.honhaarebikes.com",
   tagline: "Sarkari Schemes Ki Sab Se Tez Aur Sachi Update - Sargodha, Punjab, Pakistan",
   helplineReference: "042-99212260",
   authorTeam: "Sargodha Student Team (University of Sargodha - 6th Semester, MAD & E-Commerce)",
