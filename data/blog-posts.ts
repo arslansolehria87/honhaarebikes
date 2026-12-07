@@ -422,4 +422,166 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "cm-punjab-ebike-bank-status-pending-bop-solution-2026",
+    image: "/images/ebike-scooty.jpg",
+    title: "CM Punjab E-Bike Bank Status Pending in BOP? Complete Clearance Guide (2026)",
+    urduTitle: "ای بائیک سکیم میں بینک سٹیٹس پینڈنگ (Pending) کیوں آتا ہے؟ بینک آف پنجاب کی تصدیق کا مکمل طریقہ",
+    category: "Transport",
+    excerpt:
+      "Seeing 'Student Bonafide: Verified' and 'License: Verified' but 'Bank Status: Pending' on bikes.punjab.gov.pk? Learn exact BOP verification rules and how to clear it fast.",
+    metaTitle: "E-Bike Bank Status Pending in BOP Solution 2026 - Honhaar Ebikes",
+    metaDescription:
+      "Why is Bank Status Pending on CM Punjab E-Bike portal? Complete guide on Bank of Punjab (BOP) guarantor SIM check, income proof, and credit clearance.",
+    date: "December 7, 2026",
+    readingTime: "6 min read",
+    officialPortalUrl: "https://bikes.punjab.gov.pk/",
+    officialPortalLabel: "Check Status on bikes.punjab.gov.pk",
+    overview: [
+      { label: "Stage", value: "Bank of Punjab (BOP) Credit & Guarantor Check" },
+      { label: "Prerequisite", value: "License Verified & Student Bonafide Verified" },
+      { label: "Min. Guarantor Income", value: "PKR 40,000 / month (Verifiable)" },
+      { label: "Key Requirement", value: "Guarantor SIM must be on Guarantor's CNIC" },
+    ],
+    sections: [
+      {
+        id: "why-pending",
+        heading: "Why Does 'Bank Status: Pending' Appear After Bonafide Verification?",
+        urduNote: "یونیورسٹی اور لائسنس ویریفائی ہونے کے بعد آپ کی درخواست بینک آف پنجاب (BOP) کے پاس جاتی ہے جہاں ضامن کی تصدیق ہوتی ہے۔",
+        paragraphs: [
+          "Once your university confirms your enrollment (Student Bonafide: Verified) and DLIMS verifies your driving/learner permit (License Verification: Verified), your application moves to the Bank of Punjab (BOP) financing queue.",
+          "While BOP verifies your guarantor's CNIC, e-CIB credit history, bank statement, and SIM ownership, the portal displays 'Bank Status: Pending'. This usually takes 7 to 18 working days depending on district volume.",
+        ],
+      },
+      {
+        id: "common-blockers",
+        heading: "4 Common Reasons Bank Status Gets Delayed or Rejected",
+        bullets: [
+          "Guarantor Mobile SIM Mismatch: The mobile number entered for the guarantor is not registered against the guarantor's own CNIC.",
+          "Missing / Unclear Bank Statement: BOP requires a recent 6-month bank statement or verifiable salary slip showing at least PKR 40,000 monthly income.",
+          "Missed Verification Call: BOP verification officers often call the guarantor's registered number — missing multiple calls delays approval.",
+          "Existing Default in e-CIB: Any unpaid loan default under the guarantor's CNIC blocks interest-free bike financing.",
+        ],
+      },
+      {
+        id: "how-to-fix",
+        heading: "Action Plan: What You Should Do Today",
+        bullets: [
+          "Confirm with your parent/guarantor that their mobile SIM is biometrically registered on their own CNIC.",
+          "Keep original CNIC, recent 6-month bank statement, and salary slip/income proof ready for BOP branch visit.",
+          "Check bikes.punjab.gov.pk once every 48 hours and watch for official SMS alerts from BOP.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does Bank Status Pending take to clear in BOP?",
+        answer: "Typically 7 to 18 working days after Student Bonafide and License Verification turn green on bikes.punjab.gov.pk.",
+      },
+      {
+        question: "Can I change my guarantor SIM if it was registered on someone else's CNIC?",
+        answer: "If portal edit is locked, contact official support at support@bikes.punjab.gov.pk or visit the designated Bank of Punjab branch with your Application Number.",
+      },
+    ],
+  },
+  {
+    slug: "ebike-phase-3-bop-challan-biometric-and-delivery-schedule",
+    image: "/images/ebike-scooty.jpg",
+    title: "E-Bike Phase 3 BOP Challan, Biometric Verification & Delivery Schedule (Dec 2026)",
+    urduTitle: "ای بائیک فیز 3: بینک آف پنجاب چالان فارم، بائیو میٹرک تصدیق اور بائیک ڈلیوری شیڈول (دسمبر 2026)",
+    category: "Transport",
+    excerpt:
+      "Step-by-step guide on what happens after Bank Status is Approved: downloading the BOP challan, NADRA biometric verification, insurance/registration, and bike handover.",
+    metaTitle: "E-Bike Phase 3 BOP Challan, Biometric & Delivery Schedule 2026",
+    metaDescription:
+      "Complete guide for CM Punjab E-Bike Phase 3 winners: BOP challan payment, biometric verification, guarantor signing, and December 2026 delivery schedule.",
+    date: "December 7, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://bikes.punjab.gov.pk/",
+    officialPortalLabel: "Open bikes.punjab.gov.pk",
+    overview: [
+      { label: "Distribution Start", value: "December 15, 2026 (Phase-wise)" },
+      { label: "Monthly Installment", value: "PKR 3,028/month (Electric 36-mo)" },
+      { label: "Markup / Interest", value: "0% Interest-Free" },
+      { label: "Next Step After Bank OK", value: "Biometric & BOP Branch Agreement" },
+    ],
+    sections: [
+      {
+        id: "after-bank-approval",
+        heading: "4 Steps After Your Bank Status Turns Verified",
+        urduNote: "بینک سٹیٹس منظور ہونے کے بعد بائیک حاصل کرنے کے 4 لازمی مراحل یہ ہیں۔",
+        bullets: [
+          "1. Download Provisional Offer & Visit Assigned BOP Branch: Once approved, your portal displays your assigned Bank of Punjab branch.",
+          "2. Student & Guarantor Biometric Verification: Both the student and guarantor must complete NADRA biometric thumb verification at the BOP branch.",
+          "3. Sign Financing Agreement & Pay Processing/Registration Charges: Complete the zero-markup installment agreement and excise registration slip.",
+          "4. Delivery Slip & Dealer Handover: Collect your bike allotment slip and pick up your Pink/Black Electric Scooty or Petrol Bike from the authorized dealer/campus camp.",
+        ],
+      },
+      {
+        id: "required-originals",
+        heading: "Original Documents to Carry to the BOP Branch",
+        bullets: [
+          "Original Student CNIC + 2 photocopies",
+          "Original Guarantor CNIC + 2 photocopies",
+          "Original Valid Driving License / Learner Permit",
+          "Student University ID Card & Bonafide Certificate",
+          "Guarantor's stamped 6-month Bank Statement & Income Proof",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do both student and guarantor need to visit the Bank of Punjab branch?",
+        answer: "Yes, both the applicant student and the guarantor must visit the assigned BOP branch together for biometric verification and agreement signing.",
+      },
+    ],
+  },
+  {
+    slug: "honhaar-scholarship-merit-list-and-scrutiny-objection-fix",
+    image: "/images/honhaar-scholarship.jpg",
+    title: "Honhaar Scholarship 2026 Merit List Check & Scrutiny Objection Fix Guide",
+    urduTitle: "ہونہار سکالرشپ 2026: یونیورسٹی میرٹ لسٹ اور سکروٹنی اعتراض (Objection) دور کرنے کا طریقہ",
+    category: "Education",
+    excerpt:
+      "How universities verify Honhaar Scholarship applications, how to check your merit standing, and how to fix 'Document Objection' or 'Affidavit Mismatch' before deadline.",
+    metaTitle: "Honhaar Scholarship 2026 Merit List & Scrutiny Objection Fix Guide",
+    metaDescription:
+      "Check Honhaar Scholarship 2026 university scrutiny status, fix E-Stamp income affidavit objections, and understand 30% Matric + 70% Inter merit ranking.",
+    date: "December 7, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://honhaarscholarship.punjabhec.gov.pk/",
+    officialPortalLabel: "Open Official Honhaar Portal",
+    overview: [
+      { label: "Coverage", value: "100% Tuition Fee Waiver" },
+      { label: "Public Sector Income Cap", value: "Below PKR 350,000 / month" },
+      { label: "Private/Federal Cap", value: "Below PKR 500,000 / month" },
+      { label: "Scrutiny Authority", value: "University Financial Aid / Focal Person" },
+    ],
+    sections: [
+      {
+        id: "scrutiny-process",
+        heading: "How University Scrutiny Works for Honhaar 2026",
+        urduNote: "آن لائن اپلائی کے بعد آپ کی یونیورسٹی کا فوکل پرسن آپ کے نمبر، ڈومیسائل اور ای سٹامپ حلف نامہ چیک کرتا ہے۔",
+        paragraphs: [
+          "After submitting your application on honhaarscholarship.punjabhec.gov.pk, your university's Financial Aid Office (Focal Person) cross-checks your Matric/Inter marks, Punjab Domicile, current CGPA, and Rs. 50/100 E-Stamp Affidavit against university admission records.",
+          "If any scan is blurry or the affidavit text is incomplete, the university marks an 'Objection' on your student dashboard rather than rejecting you outright — giving you a short window to re-upload.",
+        ],
+      },
+      {
+        id: "fix-objections",
+        heading: "Most Common Scrutiny Objections & Instant Fixes",
+        bullets: [
+          "Wrong Income Affidavit Format: Re-generate using the official PHEC wording on a Rs. 50/100 Punjab E-Stamp paper with 2 witnesses and Oath Commissioner stamp.",
+          "Marks Mismatch: Ensure your entered Matric and Intermediate obtained/total marks match your BISE result card exactly.",
+          "Missing Fee Challan / Enrollment Proof: Upload your latest paid semester fee voucher or university bonafide letter.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Where do I check if my university has verified my Honhaar application?",
+        answer: "Log in to honhaarscholarship.punjabhec.gov.pk and check your Application Status tab, or contact your university's Student Financial Aid Office.",
+      },
+    ],
+  },
 ];
