@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Official Disclaimer: Honhaar Ebikes.com is an independent informational blog and is NOT affiliated with the Government of Punjab or Government of Pakistan.",
   alternates: {
-    canonical: "/disclaimer",
+    canonical: "/disclaimer/",
   },
 };
 

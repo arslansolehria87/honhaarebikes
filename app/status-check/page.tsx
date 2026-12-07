@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Step-by-step guide for CM Punjab E-Bike Phase 3 and Honhaar Scholarship 2026 status check by CNIC on official government portals.",
   alternates: {
-    canonical: "/status-check",
+    canonical: "/status-check/",
   },
 };
 

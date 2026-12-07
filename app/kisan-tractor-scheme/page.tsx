@@ -5,7 +5,7 @@ import { KISAN_TRACTOR_GUIDE } from "@/data/extra-guides";
 export const metadata: Metadata = {
   title: KISAN_TRACTOR_GUIDE.metaTitle,
   description: KISAN_TRACTOR_GUIDE.metaDescription,
-  alternates: { canonical: "/kisan-tractor-scheme" },
+  alternates: { canonical: "/kisan-tractor-scheme/" },
 };
 
 export default function KisanTractorPage() {

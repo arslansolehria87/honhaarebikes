@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Privacy Policy for Honhaar Ebikes.com explaining cookie usage, Google AdSense advertising, and our zero CNIC/password storage policy.",
   alternates: {
-    canonical: "/privacy-policy",
+    canonical: "/privacy-policy/",
   },
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: HONHAAR_GUIDE.metaTitle,
   description: HONHAAR_GUIDE.metaDescription,
   alternates: {
-    canonical: "/honhaar-scholarship-2026",
+    canonical: "/honhaar-scholarship-2026/",
   },
 };
 

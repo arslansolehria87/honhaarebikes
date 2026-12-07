@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     "Contact Honhaar Ebikes.com Sargodha Student Team for questions about Honhaar Scholarship 2026, E-Bike Scheme Phase 3, and Punjab government scheme guides.",
   alternates: {
-    canonical: "/contact-us",
+    canonical: "/contact-us/",
   },
 };
 

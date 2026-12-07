@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: EBIKE_GUIDE.metaTitle,
   description: EBIKE_GUIDE.metaDescription,
   alternates: {
-    canonical: "/e-bike-scheme-phase-3",
+    canonical: "/e-bike-scheme-phase-3/",
   },
 };
 

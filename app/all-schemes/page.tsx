@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description:
     "Complete list of Government of Punjab and Pakistan schemes: Honhaar Scholarship, E-Bike Phase 3, Apni Chhat Apna Ghar, PM Laptop, Kisan Tractor, BISP 8171.",
   alternates: {
-    canonical: "/all-schemes",
+    canonical: "/all-schemes/",
   },
 };
 

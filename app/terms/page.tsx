@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Terms and Conditions for using Honhaar Ebikes.com informational guides and resources.",
   alternates: {
-    canonical: "/terms",
+    canonical: "/terms/",
   },
 };
 

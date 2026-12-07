@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Blog & Latest Sarkari Updates 2026 - Honhaar Ebikes",
   description:
     "Original English & Urdu guides on Honhaar Scholarship 2026, E-Bike Phase 3, PM Laptop, Apni Chhat Apna Ghar, Rashan Card, Kisan Tractor, Himmat Card & Dhee Rani.",
-  alternates: { canonical: "/blog" },
+  alternates: { canonical: "/blog/" },
 };
 
 export default function BlogIndexPage() {
