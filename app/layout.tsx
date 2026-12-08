@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { Poppins, Inter, Noto_Nastaliq_Urdu } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
@@ -84,11 +83,14 @@ export default function RootLayout({
       className={`${poppins.variable} ${inter.variable} ${notoUrdu.variable}`}
     >
       <head>
-        <Script
+        <meta
+          name="google-adsense-account"
+          content="ca-pub-1494273729085816"
+        />
+        <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1494273729085816"
           crossOrigin="anonymous"
-          strategy="afterInteractive"
         />
       </head>
       <body className="min-h-screen flex flex-col bg-white text-gov-text">
