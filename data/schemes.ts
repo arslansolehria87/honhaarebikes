@@ -39,10 +39,10 @@ export const SITE_CONFIG = {
 };
 
 export const BREAKING_NEWS = [
-  "Honhaar Scholarship 2026 Apply Online Open Hai | 50,000 Scholarships & 100% Tuition Fee Coverage",
-  "E-Bike Scheme Phase 3 Distribution 15 December 2026 Se Shuru | Rs 3,028 Monthly Installment",
+  "Honhaar Scholarship Dec 2026 Update: Bina Login CNIC Status Checker Live | Provisional Merit Lists & University Document Verification Shuru",
+  "E-Bike Scheme Dec 2026 Update: Bank of Punjab (BOP) SMS & Digital Verification (dpl.bop.com.pk) Jari | Distribution 15 Dec 2026 Se Shuru",
   "Apni Chhat Apna Ghar Phase 2 Verification Jari | Official Portal par Status Check Karein",
-  "Important Notice: Hum kisi bhi user ka CNIC ya password store nahi karte — sirf official portal par guide karte hain",
+  "Important Notice: Hum kisi bhi user ka CNIC ya password store nahi karte — sirf official .gov.pk portals par guide karte hain",
 ];
 
 export const SCHEMES: SchemeItem[] = [
