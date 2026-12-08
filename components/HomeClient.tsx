@@ -30,6 +30,7 @@ import {
 } from "@/components/ui/card";
 import { AdSlot } from "@/components/AdSlot";
 import { StatusCheckTool } from "@/components/StatusCheckTool";
+import { SchemeEligibilityFinder } from "@/components/SchemeEligibilityFinder";
 import { useToast } from "@/components/ui/use-toast";
 
 const POPULAR_TAGS = ["Honhaar", "E-Bike", "Laptop", "Apni Chhat"];
@@ -304,6 +305,9 @@ export function HomeClient() {
       <section className="bg-gov-surface/50 border-y border-gov-border py-12 px-4">
         <StatusCheckTool />
       </section>
+
+      {/* ALL-IN-ONE SCHEME ELIGIBILITY FINDER */}
+      <SchemeEligibilityFinder />
 
       {/* LATEST NEWS & BLOG GUIDES */}
       <section className="mx-auto max-w-7xl px-4 pt-12">

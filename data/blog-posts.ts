@@ -20,6 +20,167 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cm-punjab-asaan-karobar-interest-free-loan-2026-guide",
+    image: "/images/apni-chhat.jpg",
+    title: "CM Punjab Asaan Karobar Interest-Free Loan 2026: Eligibility, Limit & Online Apply",
+    urduTitle: "وزیرِ اعلیٰ پنجاب آسان کاروبار بلاسود قرضہ سکیم 2026: اہلیت، قرض کی حد اور آن لائن اپلائی کا مکمل طریقہ",
+    category: "Agriculture & Welfare",
+    excerpt:
+      "Complete guide to CM Punjab Asaan Karobar Finance & Card 2026: 0% markup business loans from PKR 1 Lakh to 10 Lakh+ for youth, shopkeepers, and small enterprises.",
+    metaTitle: "CM Punjab Asaan Karobar Interest-Free Loan 2026 Apply Online - Honhaar Ebikes",
+    metaDescription:
+      "Learn how to apply for CM Punjab Asaan Karobar Finance 2026 interest-free business loan, age limits (21-57), required documents, and official PSIC portal.",
+    date: "December 8, 2026",
+    readingTime: "6 min read",
+    officialPortalUrl: "https://akf.punjab.gov.pk/",
+    officialPortalLabel: "Open Official Asaan Karobar Portal",
+    overview: [
+      { label: "Loan Type", value: "0% Interest-Free Business Loan" },
+      { label: "Loan Limit", value: "PKR 1 Lakh to PKR 10 Lakh+ (Tiered)" },
+      { label: "Age Limit", value: "21 to 57 Years (Punjab Domicile)" },
+      { label: "Repayment Tenure", value: "Up to 3 Years (Easy Monthly Installments)" },
+    ],
+    sections: [
+      {
+        id: "who-can-apply",
+        heading: "Who Is Eligible for CM Punjab Asaan Karobar Finance 2026?",
+        urduNote: "یہ سکیم پنجاب کے نوجوانوں، چھوٹے دکانداروں، اور نئے کاروبار شروع کرنے والوں کے لیے بغیر سود قرضہ فراہم کرتی ہے۔",
+        bullets: [
+          "Must be a permanent resident of Punjab with a valid CNIC and Punjab Domicile.",
+          "Age between 21 and 57 years at the time of application.",
+          "Clean e-CIB credit history with no active bank loan default.",
+          "Must have a practical small business, shop, agriculture trade, or startup plan.",
+        ],
+      },
+      {
+        id: "required-documents",
+        heading: "Documents Needed Before Applying",
+        bullets: [
+          "Original CNIC + Active SIM registered on your own CNIC",
+          "Recent passport-size photo & business/shop address details",
+          "Active Bank Account / IBAN (or Bank of Punjab verification)",
+          "FBR NTN (recommended for higher loan tiers)",
+        ],
+      },
+      {
+        id: "how-to-apply-safely",
+        heading: "How to Apply Without Falling for Fake Agents",
+        paragraphs: [
+          "Never pay any agent or middleman to submit your Asaan Karobar loan form. Only apply through the official Punjab Small Industries Corporation (PSIC) / Government of Punjab portal (akf.punjab.gov.pk) and verify any SMS strictly from official government shortcodes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is there any interest or markup on Asaan Karobar Loan 2026?",
+        answer: "No. The Government of Punjab subsidizes the markup so approved applicants repay the principal amount in easy monthly installments.",
+      },
+      {
+        question: "Can residents of Sargodha, Mianwali, Chakwal, and rural areas apply?",
+        answer: "Yes, all 36 districts of Punjab including Sargodha, Mianwali, Chakwal, Gujranwala, Lahore, and Multan are eligible.",
+      },
+    ],
+  },
+  {
+    slug: "punjab-hunarmand-naujawan-tevta-psdf-free-courses-2026",
+    image: "/images/laptop-scheme.jpg",
+    title: "Hunarmand Naujawan & TEVTA Free Skills Courses 2026: Stipend, IT & Online Admission",
+    urduTitle: "ہنرمند نوجوان اور ٹیوٹا (TEVTA / PSDF) مفت کورسز 2026: ماہانہ وظیفہ، آئی ٹی اور ٹیکنیکل داخلہ گائیڈ",
+    category: "Education",
+    excerpt:
+      "School, Matric, Inter, and unemployed youth across Punjab can learn Solar, Web Development, Freelancing, and Technical trades free with monthly stipend via TEVTA & PSDF.",
+    metaTitle: "Hunarmand Naujawan TEVTA & PSDF Free Courses 2026 - Honhaar Ebikes",
+    metaDescription:
+      "Apply for free TEVTA, PSDF, and Hunarmand Naujawan 2026 IT and technical courses in Punjab with free certification and monthly stipend.",
+    date: "December 8, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://www.tevta.gop.pk/",
+    officialPortalLabel: "Open Official TEVTA Punjab Portal",
+    overview: [
+      { label: "Course Fee", value: "100% Free (Govt. Sponsored)" },
+      { label: "Education Needed", value: "Middle / Matric / Intermediate (Course-wise)" },
+      { label: "Top Trades", value: "IT, Freelancing, Solar Tech, Electrician, AutoCAD" },
+      { label: "Certificate", value: "PBTE / NAVTTC Recognized" },
+    ],
+    sections: [
+      {
+        id: "top-free-courses",
+        heading: "Most In-Demand Free Courses in Punjab (2026)",
+        urduNote: "میٹرک، انٹر اور فارغ نوجوان ان کورسز کے ذریعے مفت ہنر اور سرٹیفکیٹ حاصل کر سکتے ہیں۔",
+        bullets: [
+          "IT & Digital: Web Development, Graphic Designing, E-Commerce, Digital Marketing, Freelancing.",
+          "Technical & Renewable: Solar Panel Installation, Electrician, HVACR, Mobile Repairing.",
+          "Women Empowerment: Fashion Designing, Beautician, Digital Skills & Tailoring.",
+        ],
+      },
+      {
+        id: "who-should-apply",
+        heading: "Eligibility & How to Apply in Your District",
+        bullets: [
+          "Punjab Domicile with valid CNIC / B-Form (typically age 18–35).",
+          "Visit your nearest Government TEVTA Institute (available in Sargodha, Mianwali, Chakwal, Gujranwala, Lahore, Rawalpindi) or apply online via tevta.gop.pk / psdf.org.pk.",
+          "Carry original educational certificates (Matric/Inter result card) and 2 passport photos.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do TEVTA / PSDF Hunarmand courses offer a monthly stipend?",
+        answer: "Selected PSDF and Punjab Skills programs provide a monthly travel/training stipend alongside free toolkit or certification depending on the batch.",
+      },
+    ],
+  },
+  {
+    slug: "punjab-boards-universities-honhaar-laptop-merit-directory-2026",
+    image: "/images/honhaar-merit-scrutiny.jpg",
+    title: "All Punjab Boards (BISE, FBISE) & Universities Honhaar / Laptop Merit Guide 2026",
+    urduTitle: "پنجاب بورڈز (سرگودھا، لاہور، راولپنڈی، گوجرانوالہ، فیڈرل) اور یونیورسٹیز ہونہار و لیپ ٹاپ میرٹ گائیڈ",
+    category: "Education",
+    excerpt:
+      "Essential guide for BISE Sargodha, Lahore, Rawalpindi, Gujranwala, Chakwal, Mianwali, and Federal Board (FBISE) students preparing for Honhaar Scholarship & PM Laptop merit.",
+    metaTitle: "Punjab Boards BISE, FBISE & Universities Merit Guide 2026 - Honhaar Ebikes",
+    metaDescription:
+      "Check how BISE Sargodha, Lahore, Rawalpindi, Gujranwala, and Federal Board marks convert into Honhaar Scholarship and PM Laptop 2026 merit.",
+    date: "December 8, 2026",
+    readingTime: "6 min read",
+    officialPortalUrl: "https://honhaarscholarship.punjabhec.gov.pk/",
+    officialPortalLabel: "Open Official Honhaar Portal",
+    overview: [
+      { label: "Covered Boards", value: "FBISE, BISE Sargodha, Lahore, RWP, GRW, Multan" },
+      { label: "Honhaar Formula", value: "30% Matric + 70% Intermediate" },
+      { label: "PM Laptop Criteria", value: "CGPA >= 2.80 (or 70%+ Annual System)" },
+      { label: "Domicile Rule", value: "Punjab Domicile (or Federal Quota as notified)" },
+    ],
+    sections: [
+      {
+        id: "board-to-uni",
+        heading: "How Your Board Marks Decide Your University Scholarship",
+        urduNote: "چاہے آپ کا بورڈ سرگودھا ہو، لاہور، راولپنڈی، گوجرانوالہ یا فیڈرل بورڈ، یونیورسٹی میں ہونہار میرٹ میٹرک 30٪ اور انٹر 70٪ سے بنتا ہے۔",
+        paragraphs: [
+          "Students from BISE Sargodha (covering Sargodha, Khushab, Mianwali, Bhakkar), BISE Rawalpindi (covering Rawalpindi, Chakwal, Attock, Jhelum), BISE Lahore, BISE Gujranwala, and Federal Board (FBISE) all compete using the standardized 30% Matric + 70% Intermediate formula for 1st/2nd semester Honhaar Scholarship.",
+          "Make sure your entered marks on the portal match your official Board Result Card / Equivalence Certificate (for O/A Levels or FBISE) down to the exact digit, otherwise university scrutiny marks an objection.",
+        ],
+      },
+      {
+        id: "avoid-verification-delay",
+        heading: "5 Things Every Board & University Student Should Keep Ready",
+        bullets: [
+          "Original Matric & Inter Result Cards (attested copies for focal person scrutiny).",
+          "Valid Punjab Domicile (B-Form/CNIC alone is not enough for final award).",
+          "University Paid Fee Voucher & Student ID Card.",
+          "Rs 50/100 Punjab E-Stamp Income Affidavit with exact PHEC wording.",
+          "Use our free Honhaar Merit Calculator & Affidavit Generator on Honhaar Ebikes.com before visiting your Focal Person.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Are Federal Board (FBISE) students with Punjab Domicile eligible for Honhaar Scholarship?",
+        answer: "Yes, if you hold a Punjab Domicile and are enrolled in an eligible public or selected private university, FBISE Matric/Inter marks are fully accepted.",
+      },
+    ],
+  },
+  {
     slug: "cm-punjab-ebike-bank-status-pending-bop-solution-2026",
     image: "/images/ebike-bop-status.jpg",
     title: "CM Punjab E-Bike Bank Status Pending in BOP? Complete Clearance Guide (2026)",
