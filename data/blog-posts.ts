@@ -397,9 +397,9 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Understand the exact PHEC merit formula, E-Stamp Rs 50/100 affidavit rules, and how to avoid rejection during university scrutiny.",
-    metaTitle: "Honhaar Scholarship Merit Formula & E-Stamp Affidavit Guide 2026 - Honhaar Ebikes",
+    metaTitle: "Honhaar Scholarship E-Stamp Affidavit Sample & Merit Formula (Dec 2026) - Honhaar Ebikes",
     metaDescription:
-      "Learn how the Honhaar Scholarship 2026 merit formula (30% Matric + 70% Intermediate) works and how to prepare a valid E-Stamp income affidavit.",
+      "Download exact PHEC Rs 50/100 E-Stamp income affidavit wording & check the 30% Matric + 70% Inter Honhaar Scholarship 2026 merit formula before university scrutiny.",
     date: "December 2, 2026",
     readingTime: "6 min read",
     officialPortalUrl: "https://honhaarscholarship.punjabhec.gov.pk/",
