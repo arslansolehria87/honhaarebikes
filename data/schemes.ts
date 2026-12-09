@@ -39,9 +39,9 @@ export const SITE_CONFIG = {
 };
 
 export const BREAKING_NEWS = [
+  "BREAKING (Dec 9, 2026): CM Punjab E-Bike Balloting Result Live on bikes.punjab.gov.pk! CNIC se Selection ya 'In Waiting List' Status Check Karein",
   "PM 500,000 Chromebook + MiFi & Laptop Scheme 2026: Class 9 se University Students Ke Liye Merit Update Jari",
   "Honhaar Scholarship Dec 2026 Update: University Interviews & Physical Document Verification Shuru | Bina Login Status Check Live",
-  "E-Bike Scheme Dec 2026 Update: Bank of Punjab (BOP) SMS & Digital Verification (dpl.bop.com.pk) Jari | Distribution 15 Dec 2026 Se Shuru",
   "BISP 8171 Update: Quarterly Stipend Rs 14,500 Jari (Jan 2027 se Rs 18,000 Planned) | Apna CNIC 8171 Par Check Karein",
 ];
 

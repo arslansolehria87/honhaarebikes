@@ -20,6 +20,69 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cm-punjab-ebike-balloting-result-2026-in-waiting-list-meaning",
+    image: "/images/ebike-delivery-challan.jpg",
+    title: "CM Punjab E-Bike Balloting Result 2026: Check by CNIC & 'In Waiting List' Meaning",
+    urduTitle: "سی ایم پنجاب ای بائیک قرعہ اندازی رزلٹ 2026: شناختی کارڈ سے رزلٹ چیک کریں اور 'In Waiting List' کا مطلب جانیں",
+    category: "Transport",
+    excerpt:
+      "CM Punjab E-Bike Balloting Result checker is live on bikes.punjab.gov.pk! Learn how to check your result by 13-digit CNIC and what 'In Waiting List' means for your bike allotment.",
+    metaTitle: "E-Bike Balloting Result 2026 Check by CNIC | In Waiting List Meaning - Honhaar Ebikes",
+    metaDescription:
+      "Check CM Punjab E-Bike Balloting Result 2026 by CNIC on bikes.punjab.gov.pk. Understand 'In Waiting List' status, when waiting list clears, and next BOP steps.",
+    date: "December 9, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://bikes.punjab.gov.pk/",
+    officialPortalLabel: "Check Balloting Result on bikes.punjab.gov.pk",
+    overview: [
+      { label: "Result Portal", value: "bikes.punjab.gov.pk (Balloting Result)" },
+      { label: "Check Method", value: "13-Digit CNIC + 4-Digit Captcha" },
+      { label: "Waiting List Meaning", value: "Eligible Reserve Pool (Upgraded if Selected Fail Verification)" },
+      { label: "Distribution Start", value: "December 15, 2026 (Phase-wise)" },
+    ],
+    sections: [
+      {
+        id: "how-to-check",
+        heading: "How to Check Your CM Punjab E-Bike Balloting Result by CNIC",
+        urduNote: "اب آپ بغیر لاگ ان کے بھی صرف اپنا 13 ہندسوں کا شناختی کارڈ نمبر اور کیپچا درج کر کے اپنا قرعہ اندازی رزلٹ چیک کر سکتے ہیں۔",
+        bullets: [
+          "1. Open the official Government of Punjab portal: bikes.punjab.gov.pk.",
+          "2. Go to the 'Balloting Result' section.",
+          "3. Enter your 13-digit CNIC (e.g., 38403-XXXXXXX-X) and the 4-digit Captcha shown on screen.",
+          "4. Click 'Check Result' to view your Division, District, and Selection or Waiting List status.",
+        ],
+      },
+      {
+        id: "waiting-list-meaning",
+        heading: "What Does 'In Waiting List' Mean? Will You Still Get an E-Bike?",
+        urduNote: "اگر آپ کا سٹیٹس 'In Waiting List' آ رہا ہے تو اس کا مطلب ہے کہ آپ مسترد (Reject) نہیں ہوئے بلکہ ریزرو لسٹ میں ہیں۔",
+        paragraphs: [
+          "Seeing 'In Waiting List — Your application is on the waiting list' means your application passed initial eligibility and was placed in the official reserve queue for your District and Bike Category.",
+          "Waiting list applicants are upgraded automatically whenever initially selected students fail Bank of Punjab (BOP) guarantor/e-CIB verification, lack a valid driving/learner license, miss their biometric deadline, or cancel their allotment.",
+        ],
+      },
+      {
+        id: "what-to-do-next",
+        heading: "3 Things Waiting List Applicants Should Keep Ready",
+        bullets: [
+          "Keep your Learner/Driving License active so you are not disqualified if your turn comes.",
+          "Ensure your parent/guarantor's mobile SIM is registered on their own CNIC and e-CIB record is clean.",
+          "Recheck bikes.punjab.gov.pk weekly after December 15, 2026 as district-wise verification rejections free up waiting list slots.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does 'In Waiting List' mean my E-Bike application is rejected?",
+        answer: "No. It means you are in the reserve queue and can be promoted to Selected if initially selected applicants fail verification or drop out.",
+      },
+      {
+        question: "When will the E-Bike waiting list start clearing?",
+        answer: "Waiting list upgrades typically begin after initial selected candidates complete or miss their Bank of Punjab (BOP) verification and biometric deadlines around mid-to-late December 2026.",
+      },
+    ],
+  },
+  {
     slug: "pm-500000-chromebook-mifi-and-laptop-scheme-2026-guide",
     image: "/images/laptop-scheme.jpg",
     title: "PM 500,000 Free Chromebook (with MiFi) & Laptop Scheme 2026: Class 9 to University Guide",
