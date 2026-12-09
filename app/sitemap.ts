@@ -5,6 +5,7 @@ import { BLOG_POSTS } from "@/data/blog-posts";
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
+    "/e-bike-balloting-result",
     "/honhaar-scholarship-2026",
     "/e-bike-scheme-phase-3",
     "/apni-chhat-apna-ghar",

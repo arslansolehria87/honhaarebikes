@@ -19,6 +19,7 @@ import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
+  { label: "Balloting Result", href: "/e-bike-balloting-result" },
   { label: "Honhaar Scholarship", href: "/honhaar-scholarship-2026" },
   { label: "E-Bike Scheme", href: "/e-bike-scheme-phase-3" },
   { label: "All Schemes", href: "/all-schemes" },
