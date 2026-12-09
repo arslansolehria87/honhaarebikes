@@ -20,6 +20,53 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "pm-500000-chromebook-mifi-and-laptop-scheme-2026-guide",
+    image: "/images/laptop-scheme.jpg",
+    title: "PM 500,000 Free Chromebook (with MiFi) & Laptop Scheme 2026: Class 9 to University Guide",
+    urduTitle: "وزیرِ اعظم 5 لاکھ مفت کروم بُک (بمع MiFi انٹرنیٹ) اور لیپ ٹاپ سکیم 2026: کلاس 9 سے یونیورسٹی طلبہ کے لیے گائیڈ",
+    category: "Education",
+    excerpt:
+      "Latest Dec 2026 update: Federal Government's 500,000 Chromebooks with MiFi internet for Class 9+ high-achieving students alongside PM Youth Laptop Scheme Phase 4/5 via HEC.",
+    metaTitle: "PM 500,000 Free Chromebook MiFi & Laptop Scheme 2026 - Honhaar Ebikes",
+    metaDescription:
+      "Complete guide to the PM 500,000 Chromebook with MiFi internet rollout for Grade 9+ board students and PM Youth Laptop Scheme Phase 4/5 via HEC.",
+    date: "December 9, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://pmyp.gov.pk/",
+    officialPortalLabel: "Open Official PM Youth Portal",
+    overview: [
+      { label: "School / College Rollout", value: "500,000 Chromebooks + MiFi Internet (Grade 9+)" },
+      { label: "University Rollout", value: "PM Youth Laptop Phase IV/V (Core i7 via HEC)" },
+      { label: "Selection Basis", value: "Purely Academic Merit (Board / CGPA)" },
+      { label: "Application Fee", value: "Rs. 0 (100% Free)" },
+    ],
+    sections: [
+      {
+        id: "two-tracks",
+        heading: "Chromebooks for Class 9–12 vs. Laptops for University Students",
+        urduNote: "اب صرف یونیورسٹی ہی نہیں بلکہ کلاس 9 اور اس سے اوپر کے پوزیشن ہولڈر سکول و مدرسہ طلبہ کے لیے بھی 5 لاکھ کروم بُکس اور MiFi انٹرنیٹ کا پروگرام شروع کیا گیا ہے۔",
+        paragraphs: [
+          "Under the expanded Prime Minister's Youth Programme (PMYP), the technology drive now covers two major student groups: university students receiving high-spec laptops through HEC Phase IV/V merit lists, and high-achieving school students (Grade 9 upwards, including public boards and madaris) targeted under a massive 500,000 Chromebooks with MiFi internet rollout.",
+        ],
+      },
+      {
+        id: "how-to-check-eligibility",
+        heading: "How Students Can Prepare & Verify Merit Safely",
+        bullets: [
+          "University Students: Maintain CGPA 2.80+ (or 70%+ in annual system) and confirm your departmental focal person has verified your HEC PMYP profile.",
+          "Board / School Students (FBISE & Punjab Boards): Keep your official Matric/Class 9–10 result cards and B-Form/CNIC updated with your school principal.",
+          "Never trust WhatsApp 'Free Laptop Registration' links asking for JazzCash/Easypaisa fees — official distributions only happen via pmyp.gov.pk and HEC/school focal persons.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do Grade 9 and Matric students qualify for the Chromebook + MiFi scheme?",
+        answer: "Yes, the 500,000 Chromebook with MiFi initiative specifically targets high-achieving students from Grade 9 upwards alongside university laptop distributions.",
+      },
+    ],
+  },
+  {
     slug: "cm-punjab-asaan-karobar-interest-free-loan-2026-guide",
     image: "/images/apni-chhat.jpg",
     title: "CM Punjab Asaan Karobar Interest-Free Loan 2026: Eligibility, Limit & Online Apply",

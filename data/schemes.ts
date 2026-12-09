@@ -39,10 +39,10 @@ export const SITE_CONFIG = {
 };
 
 export const BREAKING_NEWS = [
-  "Honhaar Scholarship Dec 2026 Update: Bina Login CNIC Status Checker Live | Provisional Merit Lists & University Document Verification Shuru",
+  "PM 500,000 Chromebook + MiFi & Laptop Scheme 2026: Class 9 se University Students Ke Liye Merit Update Jari",
+  "Honhaar Scholarship Dec 2026 Update: University Interviews & Physical Document Verification Shuru | Bina Login Status Check Live",
   "E-Bike Scheme Dec 2026 Update: Bank of Punjab (BOP) SMS & Digital Verification (dpl.bop.com.pk) Jari | Distribution 15 Dec 2026 Se Shuru",
-  "Apni Chhat Apna Ghar Phase 2 Verification Jari | Official Portal par Status Check Karein",
-  "Important Notice: Hum kisi bhi user ka CNIC ya password store nahi karte — sirf official .gov.pk portals par guide karte hain",
+  "BISP 8171 Update: Quarterly Stipend Rs 14,500 Jari (Jan 2027 se Rs 18,000 Planned) | Apna CNIC 8171 Par Check Karein",
 ];
 
 export const SCHEMES: SchemeItem[] = [
