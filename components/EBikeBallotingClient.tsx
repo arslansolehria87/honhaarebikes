@@ -69,13 +69,13 @@ export function EBikeBallotingClient() {
             Check Your Selection or Waiting List Status
           </h2>
           <p className="mx-auto max-w-2xl text-sm sm:text-base text-gov-text">
-            Enter your <strong>13-digit CNIC</strong> and <strong>4-digit Captcha</strong> directly on the official Government of Punjab portal to view your Division, District, and Balloting Status.
+            Out of <strong>328,000</strong> completed applications, <strong>100,000 E-Bikes</strong> (55% female, 45% male) were balloted on Dec 9, 2026. Enter your <strong>13-digit CNIC</strong> and <strong>4-digit Captcha</strong> directly on the official Government of Punjab portal to view your status.
           </p>
 
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 text-left max-w-2xl mx-auto">
             <div className="rounded-xl border border-gov-border bg-gov-surface/60 p-3.5 text-xs">
               <span className="font-bold text-gov-primary block">Step 1</span>
-              Click the official portal button below to open <strong>bikes.punjab.gov.pk</strong>.
+              Click the official portal button below to open <strong>bikes.punjab.gov.pk/ballot-result</strong>.
             </div>
             <div className="rounded-xl border border-gov-border bg-gov-surface/60 p-3.5 text-xs">
               <span className="font-bold text-gov-primary block">Step 2</span>
@@ -90,7 +90,7 @@ export function EBikeBallotingClient() {
           <div className="pt-2">
             <Button asChild size="lg" className="text-base px-8 py-6 shadow-md">
               <a
-                href="https://bikes.punjab.gov.pk/"
+                href="https://bikes.punjab.gov.pk/ballot-result"
                 target="_blank"
                 rel="noopener noreferrer"
               >

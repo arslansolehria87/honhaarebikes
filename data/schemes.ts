@@ -39,10 +39,10 @@ export const SITE_CONFIG = {
 };
 
 export const BREAKING_NEWS = [
-  "BREAKING (Dec 9, 2026): CM Punjab E-Bike Balloting Result Live on bikes.punjab.gov.pk! CNIC se Selection ya 'In Waiting List' Status Check Karein",
-  "PM 500,000 Chromebook + MiFi & Laptop Scheme 2026: Class 9 se University Students Ke Liye Merit Update Jari",
+  "BREAKING (Dec 10, 2026): E-Bike Balloting Result Live at bikes.punjab.gov.pk/ballot-result (100,000 Bikes out of 328,000 Apps) — Check CNIC Now",
   "Honhaar Scholarship Dec 2026 Update: University Interviews & Physical Document Verification Shuru | Bina Login Status Check Live",
-  "BISP 8171 Update: Quarterly Stipend Rs 14,500 Jari (Jan 2027 se Rs 18,000 Planned) | Apna CNIC 8171 Par Check Karein",
+  "PM 500,000 Chromebook + MiFi & Laptop Scheme 2026: Class 9 se University Students Ke Liye Merit Update Jari",
+  "Kisan Card Rabi Update: SMS 'PKC [CNIC]' to 8070 | BISP 8171 Quarterly Stipend Rs 14,500 Jari",
 ];
 
 export const SCHEMES: SchemeItem[] = [
