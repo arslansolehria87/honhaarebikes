@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { StatusCheckTool } from "@/components/StatusCheckTool";
+import { StudentToolsWidget } from "@/components/StudentToolsWidget";
 
 export const metadata: Metadata = {
   title: "E-Bike & Honhaar Status Check by CNIC (2026 Guide)",
@@ -37,6 +38,8 @@ export default function StatusCheckPage() {
       </div>
 
       <StatusCheckTool />
+
+      <StudentToolsWidget />
 
       <section className="rounded-xl border border-gray-200 bg-gray-50 p-6 space-y-3">
         <h2 className="font-heading text-lg font-bold text-black">

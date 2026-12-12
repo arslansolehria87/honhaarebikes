@@ -27,7 +27,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Transport",
     excerpt:
       "Selected in the Dec 9 E-Bike Ballot? Read the urgent Punjab Transport Department & Bank of Punjab (9267 SMS) rules on mandatory Guarantor Biometric and Physical Verification before Dec 15 batch delivery.",
-    metaTitle: "E-Bike BOP 9267 SMS & Guarantor Biometric Verification Guide (Dec 2026) - Honhaar Ebikes",
+    metaTitle: "E-Bike BOP 9267 SMS & Guarantor Biometric Verification Guide (Dec 2026)",
     metaDescription:
       "Complete guide to CM Punjab E-Bike BOP 9267 SMS, mandatory guarantor biometric and physical verification, Dec 15 batch-wise bike delivery, and waiting list promotion.",
     date: "December 12, 2026",
@@ -97,7 +97,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Transport",
     excerpt:
       "CM Punjab E-Bike Balloting Result checker is live on bikes.punjab.gov.pk! Learn how to check your result by 13-digit CNIC and what 'In Waiting List' means for your bike allotment.",
-    metaTitle: "E-Bike Balloting Result 2026 Check by CNIC | In Waiting List Meaning - Honhaar Ebikes",
+    metaTitle: "E-Bike Balloting Result 2026 Check by CNIC | In Waiting List Meaning",
     metaDescription:
       "Check CM Punjab E-Bike Balloting Result 2026 by CNIC on bikes.punjab.gov.pk. Understand 'In Waiting List' status, when waiting list clears, and next BOP steps.",
     date: "December 9, 2026",
@@ -160,7 +160,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Latest Dec 2026 update: Federal Government's 500,000 Chromebooks with MiFi internet for Class 9+ high-achieving students alongside PM Youth Laptop Scheme Phase 4/5 via HEC.",
-    metaTitle: "PM 500,000 Free Chromebook MiFi & Laptop Scheme 2026 - Honhaar Ebikes",
+    metaTitle: "PM 500,000 Free Chromebook MiFi & Laptop Scheme 2026",
     metaDescription:
       "Complete guide to the PM 500,000 Chromebook with MiFi internet rollout for Grade 9+ board students and PM Youth Laptop Scheme Phase 4/5 via HEC.",
     date: "December 9, 2026",
@@ -207,7 +207,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "Complete guide to CM Punjab Asaan Karobar Finance & Card 2026: 0% markup business loans from PKR 1 Lakh to 10 Lakh+ for youth, shopkeepers, and small enterprises.",
-    metaTitle: "CM Punjab Asaan Karobar Interest-Free Loan 2026 Apply Online - Honhaar Ebikes",
+    metaTitle: "CM Punjab Asaan Karobar Interest-Free Loan 2026 Apply Online",
     metaDescription:
       "Learn how to apply for CM Punjab Asaan Karobar Finance 2026 interest-free business loan, age limits (21-57), required documents, and official PSIC portal.",
     date: "December 8, 2026",
@@ -269,7 +269,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "School, Matric, Inter, and unemployed youth across Punjab can learn Solar, Web Development, Freelancing, and Technical trades free with monthly stipend via TEVTA & PSDF.",
-    metaTitle: "Hunarmand Naujawan TEVTA & PSDF Free Courses 2026 - Honhaar Ebikes",
+    metaTitle: "Hunarmand Naujawan TEVTA & PSDF Free Courses 2026",
     metaDescription:
       "Apply for free TEVTA, PSDF, and Hunarmand Naujawan 2026 IT and technical courses in Punjab with free certification and monthly stipend.",
     date: "December 8, 2026",
@@ -318,7 +318,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Essential guide for BISE Sargodha, Lahore, Rawalpindi, Gujranwala, Chakwal, Mianwali, and Federal Board (FBISE) students preparing for Honhaar Scholarship & PM Laptop merit.",
-    metaTitle: "Punjab Boards BISE, FBISE & Universities Merit Guide 2026 - Honhaar Ebikes",
+    metaTitle: "Punjab Boards BISE, FBISE & Universities Merit Guide 2026",
     metaDescription:
       "Check how BISE Sargodha, Lahore, Rawalpindi, Gujranwala, and Federal Board marks convert into Honhaar Scholarship and PM Laptop 2026 merit.",
     date: "December 8, 2026",
@@ -642,7 +642,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "Step-by-step guide to Punjab Socio-Economic Registry (PSER) survey, eligibility for Rashan Card subsidies, and how to verify your household record.",
-    metaTitle: "Punjab Rashan Card 2026 PSER Registration & Eligibility Guide - Honhaar Ebikes",
+    metaTitle: "Punjab Rashan Card 2026 PSER Registration & Eligibility Guide",
     metaDescription:
       "Learn how to register for Punjab Rashan Card 2026 via PSER (pser.punjab.gov.pk), eligibility criteria, required documents, and monthly flour/grocery subsidy.",
     date: "December 2, 2026",
@@ -694,7 +694,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Housing",
     excerpt:
       "Detailed breakdown of the Rs 15 Lakh interest-free housing loan, PMT poverty score threshold, and district-wise quota in Punjab.",
-    metaTitle: "Apni Chhat Apna Ghar Phase 2 PMT Score & Loan Repayment Guide - Honhaar Ebikes",
+    metaTitle: "Apni Chhat Apna Ghar Phase 2 PMT Score & Loan Repayment Guide",
     metaDescription:
       "Understand Apni Chhat Apna Ghar Phase 2 PMT score requirements, 5 Marla urban / 10 Marla rural plot rules, and 7-9 year Rs 14,000 monthly repayment.",
     date: "December 2, 2026",
@@ -742,7 +742,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Prepare for the upcoming PM Laptop Scheme cycle: learn how HEC calculates merit, what documents your university Focal Person checks, and expected specs.",
-    metaTitle: "PM Youth Laptop Scheme 2026 Specs & CGPA Merit Guide - Honhaar Ebikes",
+    metaTitle: "PM Youth Laptop Scheme 2026 Specs & CGPA Merit Guide",
     metaDescription:
       "Complete guide on PM Youth Laptop Scheme merit calculation, minimum CGPA requirements for BS/MS/PhD students, and Focal Person verification.",
     date: "December 2, 2026",
@@ -780,7 +780,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "How Punjab farmers can use the Kisan Card for interest-free fertilizer/seed loans and apply for the Rs 10 Lakh Green Tractor subsidy.",
-    metaTitle: "Kisan Card & Green Tractor Scheme Punjab 2026 Guide - Honhaar Ebikes",
+    metaTitle: "Kisan Card & Green Tractor Scheme Punjab 2026 Guide",
     metaDescription:
       "Learn how Punjab farmers qualify for Maryam Nawaz Kisan Card interest-free agricultural loans and Rs 10 Lakh CM Punjab Green Tractor subsidy.",
     date: "December 2, 2026",
@@ -817,7 +817,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "Eligibility criteria, Social Welfare Department verification, and ATM cash withdrawal process for differently-abled persons under Himmat Card.",
-    metaTitle: "CM Punjab Himmat Card 2026 Eligibility & Quarterly Stipend Guide - Honhaar Ebikes",
+    metaTitle: "CM Punjab Himmat Card 2026 Eligibility & Quarterly Stipend Guide",
     metaDescription:
       "Complete guide for CM Punjab Himmat Card 2026: Rs 10,500 quarterly stipend for persons with disabilities, DPMIS registration, and Bank of Punjab ATM card.",
     date: "December 2, 2026",
@@ -854,7 +854,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Agriculture & Welfare",
     excerpt:
       "How deserving families in Punjab can apply for the CM Punjab Mass Marriage (Dhee Rani) Programme for Rs 100,000 salami and household essentials.",
-    metaTitle: "CM Punjab Dhee Rani Programme 2026 Online Apply & Eligibility - Honhaar Ebikes",
+    metaTitle: "CM Punjab Dhee Rani Programme 2026 Online Apply & Eligibility",
     metaDescription:
       "CM Punjab Dhee Rani Programme 2026 guide: Rs 100,000 wedding salami via ATM card, collective marriage support, and official cmp.punjab.gov.pk apply steps.",
     date: "December 2, 2026",
@@ -893,7 +893,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Protect your CNIC, bank account, and portal passwords from WhatsApp scams. Always verify official .gov.pk domains before entering personal data.",
-    metaTitle: "How to Spot Fake Sarkari Scheme Websites in Pakistan - Honhaar Ebikes",
+    metaTitle: "How to Spot Fake Sarkari Scheme Websites in Pakistan",
     metaDescription:
       "Safety checklist for Pakistani students: how to identify fake Honhaar Scholarship, E-Bike, and BISP 8171 scams and verify official .gov.pk domains.",
     date: "December 2, 2026",

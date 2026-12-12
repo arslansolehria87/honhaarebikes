@@ -9,7 +9,7 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/componen
 import { AdSlot } from "@/components/AdSlot";
 
 export const metadata: Metadata = {
-  title: "All Government Schemes Pakistan 2026 - Honhaar Ebikes",
+  title: "All Government Schemes Pakistan 2026",
   description:
     "Complete list of Government of Punjab and Pakistan schemes: Honhaar Scholarship, E-Bike Phase 3, Apni Chhat Apna Ghar, PM Laptop, Kisan Tractor, BISP 8171.",
   alternates: {

@@ -233,6 +233,18 @@ export function ArticleTemplate({ guide }: { guide: GuideArticle }) {
             )}
           </header>
 
+          <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 space-y-1.5">
+            <div className="text-xs font-bold uppercase tracking-wider text-emerald-800">
+              Quick Answer · Independent Editorial Summary
+            </div>
+            <p className="text-sm text-gray-800 leading-relaxed">
+              {guide.metaDescription}
+            </p>
+            <p className="text-xs text-gray-600">
+              Source: Official Government Portal ({guide.officialPortalUrl}) · Last Updated: {guide.date}
+            </p>
+          </div>
+
           {/* Table of Contents (Shadcn Accordion) */}
           <Card className="bg-gov-surface/60">
             <CardContent className="p-4">

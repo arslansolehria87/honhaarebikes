@@ -4,7 +4,7 @@ export const APNI_CHHAT_GUIDE: GuideArticle = {
   slug: "/apni-chhat-apna-ghar",
   title: "Apni Chhat Apna Ghar Scheme 2026 – Online Apply, Eligibility & Interest-Free Loan Details",
   urduTitle: "اپنی چھت اپنا گھر سکیم 2026: بلاسود قرضہ، اہلیت اور آن لائن اپلائی کرنے کا طریقہ",
-  metaTitle: "Apni Chhat Apna Ghar Apply Online 2026 | Eligibility & Loan Guide - Honhaar Ebikes",
+  metaTitle: "Apni Chhat Apna Ghar Apply Online 2026 | Eligibility & Loan Guide",
   metaDescription:
     "Apni Chhat Apna Ghar Scheme Phase 2 guide: Rs 15 Lakh interest-free housing loan in Punjab, eligibility criteria, required documents, and official acag.punjab.gov.pk link.",
   author: "Sargodha Student Team",
@@ -149,7 +149,7 @@ export const KISAN_TRACTOR_GUIDE: GuideArticle = {
   slug: "/kisan-tractor-scheme",
   title: "CM Punjab Green Tractor Scheme 2026 – Rs 10 Lakh Subsidy, Eligibility & Apply Guide",
   urduTitle: "وزیر اعلیٰ پنجاب کسان گرین ٹریکٹر سکیم 2026: 10 لاکھ روپے سبسڈی اور اہلیت",
-  metaTitle: "Kisan Tractor Scheme 2026 | CM Punjab Green Tractor Subsidy Guide - Honhaar Ebikes",
+  metaTitle: "Kisan Tractor Scheme 2026 | CM Punjab Green Tractor Subsidy Guide",
   metaDescription:
     "CM Punjab Green Tractor Scheme 2026 guide: Rs 10 Lakh government subsidy per tractor, land ownership eligibility (1 to 50 acres), and official gts.punjab.gov.pk link.",
   author: "Sargodha Student Team",
