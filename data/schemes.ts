@@ -39,10 +39,10 @@ export const SITE_CONFIG = {
 };
 
 export const BREAKING_NEWS = [
-  "BREAKING (Dec 10, 2026): E-Bike Balloting Result Live at bikes.punjab.gov.pk/ballot-result (100,000 Bikes out of 328,000 Apps) — Check CNIC Now",
-  "Honhaar Scholarship Dec 2026 Update: University Interviews & Physical Document Verification Shuru | Bina Login Status Check Live",
-  "PM 500,000 Chromebook + MiFi & Laptop Scheme 2026: Class 9 se University Students Ke Liye Merit Update Jari",
-  "Kisan Card Rabi Update: SMS 'PKC [CNIC]' to 8070 | BISP 8171 Quarterly Stipend Rs 14,500 Jari",
+  "NEW (Dec 12, 2026): BOP '9267' SMS & Guarantor Biometric + Physical Verification Lazmi — Dec 15 Batch Delivery Se Pehle Mukammal Karein",
+  "E-Bike Balloting Result Live at bikes.punjab.gov.pk/ballot-result (100,000 Bikes) — Fail Verification Seats Shift to Waiting List",
+  "Honhaar Scholarship Phase IV (Dec 2026): Public Universities (UOS, PU, BZU, GCUF) Physical Document Verification & Interviews Jari",
+  "BISP 8171 Quarterly Stipend Rs 14,500 Digital Wallet Disbursement Jari | Apni Chhat Apna Ghar Portal Tracking Active",
 ];
 
 export const SCHEMES: SchemeItem[] = [

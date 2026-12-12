@@ -20,6 +20,76 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "ebike-bop-9267-sms-guarantor-biometric-physical-verification-2026",
+    image: "/images/ebike-bop-status.jpg",
+    title: "CM Punjab E-Bike BOP 9267 SMS, Guarantor Biometric & Dec 15 Delivery Alert (2026)",
+    urduTitle: "ای بائیک سکیم BOP 9267 میسج اور ضامن کی بائیو میٹرک و فزیکل تصدیق لازمی — 15 دسمبر ڈلیوری الرٹ",
+    category: "Transport",
+    excerpt:
+      "Selected in the Dec 9 E-Bike Ballot? Read the urgent Punjab Transport Department & Bank of Punjab (9267 SMS) rules on mandatory Guarantor Biometric and Physical Verification before Dec 15 batch delivery.",
+    metaTitle: "E-Bike BOP 9267 SMS & Guarantor Biometric Verification Guide (Dec 2026) - Honhaar Ebikes",
+    metaDescription:
+      "Complete guide to CM Punjab E-Bike BOP 9267 SMS, mandatory guarantor biometric and physical verification, Dec 15 batch-wise bike delivery, and waiting list promotion.",
+    date: "December 12, 2026",
+    readingTime: "5 min read",
+    officialPortalUrl: "https://bikes.punjab.gov.pk/ballot-result",
+    officialPortalLabel: "Check Ballot & BOP Status on bikes.punjab.gov.pk",
+    overview: [
+      { label: "Official Bank SMS", value: "9267 (Bank of Punjab - BOP)" },
+      { label: "Mandatory Step 1", value: "Guarantor Biometric Verification" },
+      { label: "Mandatory Step 2", value: "Physical Verification (Student + Guarantor)" },
+      { label: "Batch Handover Start", value: "December 15, 2026 (District-wise)" },
+    ],
+    sections: [
+      {
+        id: "bop-9267-sms-meaning",
+        heading: "What Does the Bank of Punjab (9267) SMS Mean After E-Bike Balloting?",
+        urduNote: "قرعہ اندازی میں نام آنے کے بعد بینک آف پنجاب کے آفیشل کوڈ 9267 سے آنے والا ایس ایم ایس قرض کی کارروائی مکمل کرنے کی دعوت ہے، صرف قرعہ اندازی جیتنا بائیک ملنے کی حتمی ضمانت نہیں۔",
+        paragraphs: [
+          "Following the computerized e-balloting of 100,000 bikes (55% female quota, 45% male quota, plus approved transgender students), the Bank of Punjab (BOP) has started sending official SMS alerts from short-code 9267.",
+          "The Punjab Transport and Mass Transit Department has clarified that appearing as 'Selected' in the ballot does NOT automatically guarantee bike delivery unless you complete BOP's mandatory financing and verification steps on time.",
+        ],
+      },
+      {
+        id: "two-mandatory-verifications",
+        heading: "2 Mandatory BOP Verifications Required Before Final Bike Handover",
+        urduNote: "محکمہ ٹرانسپورٹ پنجاب کے مطابق بائیک کے حصول کے لیے طالب علم اور ضامن دونوں کی فزیکل اور بائیو میٹرک تصدیق لازمی ہے۔",
+        bullets: [
+          "1. Guarantor Biometric Verification: Your nominated financial guarantor must complete NADRA-linked biometric thumb verification through the designated BOP process/branch.",
+          "2. Physical Verification (Applicant & Guarantor): BOP teams verify the physical presence, student enrollment proof, and guarantor income/CNIC records of both the student and the guarantor.",
+          "3. Down Payment & Lease Agreement: Sign the interest-free financing schedule and deposit the prescribed down payment challan only through official BOP channels.",
+          "4. Scam Warning: Never pay any agent or click WhatsApp links claiming instant bike delivery. Only trust bikes.punjab.gov.pk and official 9267 / BOP branch instructions.",
+        ],
+      },
+      {
+        id: "waiting-list-promotion",
+        heading: "Good News for 'In Waiting List' Students & Dec 15 Batch Delivery",
+        urduNote: "جو منتخب طلبہ مقررہ وقت میں ضامن کی بائیو میٹرک یا بینک تصدیق مکمل نہیں کریں گے ان کی بائیک کینسل ہو کر ویٹنگ لسٹ والے طلبہ کو منتقل ہو جائے گی۔",
+        paragraphs: [
+          "If a selected candidate fails to pass guarantor biometric/physical verification or misses the BOP documentation deadline, their provisional allocation is cancelled and automatically assigned to the next eligible student on the District Waiting List.",
+          "Formal bike distribution is scheduled to begin around December 15, 2026 in district-wise batches. Selected students should wait for their official collection date and venue notification on their portal dashboard or SMS before traveling to any handover point.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is 9267 an official Bank of Punjab SMS number for the E-Bike Scheme?",
+        answer:
+          "Yes, 9267 is used by Bank of Punjab for official notifications. However, always cross-verify every instruction by logging directly into your official dashboard at bikes.punjab.gov.pk and never share OTPs or PINs with callers.",
+      },
+      {
+        question: "Will everyone get their E-Bike on December 15, 2026?",
+        answer:
+          "No. December 15, 2026 marks the start of batch-wise, district-by-district distribution for students whose BOP biometric, physical verification, and loan files are 100% cleared.",
+      },
+      {
+        question: "How does my 'In Waiting List' status change to 'Selected'?",
+        answer:
+          "Whenever provisionally selected applicants in your district fail BOP guarantor verification or withdraw, the system promotes waiting-list candidates in merit/ballot order.",
+      },
+    ],
+  },
+  {
     slug: "cm-punjab-ebike-balloting-result-2026-in-waiting-list-meaning",
     image: "/images/ebike-delivery-challan.jpg",
     title: "CM Punjab E-Bike Balloting Result 2026: Check by CNIC & 'In Waiting List' Meaning",
