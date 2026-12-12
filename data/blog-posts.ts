@@ -925,4 +925,115 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "honhaar-scholarship-2nd-semester-renewal-and-cgpa-policy-2026",
+    image: "/images/honhaar-scholarship.jpg",
+    title: "Honhaar Scholarship 2nd Semester & Renewal CGPA Policy (2026 Guide)",
+    urduTitle: "ہونہار سکالرشپ دوسرے سمسٹر اور رینیوول سی جی پی اے پالیسی 2026",
+    category: "Education",
+    excerpt:
+      "Learn how CM Punjab Honhaar Scholarship renewal works across semesters, minimum CGPA/attendance rules, and university focal person verification.",
+    metaTitle: "Honhaar Scholarship 2nd Semester & Renewal Policy 2026",
+    metaDescription:
+      "Check CM Punjab Honhaar Scholarship 2nd semester eligibility, renewal CGPA requirements, and PHEC university verification rules on honhaarscholarship.punjabhec.gov.pk.",
+    date: "December 12, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://honhaarscholarship.punjabhec.gov.pk/",
+    officialPortalLabel: "Check Renewal on Official Honhaar Portal",
+    overview: [
+      { label: "Portal", value: "honhaarscholarship.punjabhec.gov.pk" },
+      { label: "Coverage", value: "100% Tuition Fee (Per Eligible Semester)" },
+      { label: "Verification", value: "University Focal Person & PHEC" },
+    ],
+    sections: [
+      {
+        id: "renewal-rules",
+        heading: "How Honhaar Scholarship Renewal Works Across Semesters",
+        paragraphs: [
+          "Awardees must maintain satisfactory academic standing, regular enrollment, and minimum attendance as verified by their university's Honhaar Focal Person each academic year/semester.",
+          "If a student freezes a semester, transfers without PHEC approval, or fails to meet their university's minimum progression CGPA, disbursement may be paused.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need to re-apply every semester for Honhaar Scholarship?",
+        answer: "No, existing awardees do not submit a fresh application; your university focal person verifies your ongoing enrollment and academic standing on the PHEC portal.",
+      },
+    ],
+  },
+  {
+    slug: "bisp-8171-dynamic-survey-and-portal-error-codes-2026",
+    image: "/images/bisp-8171.jpg",
+    title: "BISP 8171 Dynamic Survey & Portal Error Codes Fix Guide (2026)",
+    urduTitle: "بی آئی ایس پی 8171 ڈائنامک سروے اور پورٹل ایرر کوڈز حل کرنے کا طریقہ",
+    category: "Agriculture & Welfare",
+    excerpt:
+      "Seeing 'Under Verification' or 'Ineligible' on 8171.bisp.gov.pk? Understand BISP Dynamic Survey updates, 8171 SMS rules, and biometric fixes.",
+    metaTitle: "BISP 8171 Dynamic Survey & Error Code Fix Guide 2026",
+    metaDescription:
+      "Fix BISP 8171 portal 'Under Verification' or 'Ineligible' status. Complete guide to BISP Dynamic Survey registration, 8171 SMS, and NADRA biometric verification.",
+    date: "December 12, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://8171.bisp.gov.pk/",
+    officialPortalLabel: "Check Status on 8171.bisp.gov.pk",
+    overview: [
+      { label: "Official Portal", value: "8171.bisp.gov.pk" },
+      { label: "Official SMS", value: "8171 (Own CNIC SIM)" },
+      { label: "Survey", value: "BISP Tehsil Dynamic Registration Desk" },
+    ],
+    sections: [
+      {
+        id: "dynamic-survey",
+        heading: "How to Complete or Update Your BISP Dynamic Survey",
+        paragraphs: [
+          "Households whose socio-economic data is outdated or marked 'Under Verification' must visit their nearest BISP Tehsil Office with original CNIC, children's B-Forms, and latest electricity/gas bills.",
+          "Always use 8171.bisp.gov.pk or SMS 8171 from a SIM registered on your own CNIC.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I update my BISP Dynamic Survey online from home?",
+        answer: "No, Dynamic Survey registration and biometric updates must be completed in person at an official BISP Tehsil Registration Desk.",
+      },
+    ],
+  },
+  {
+    slug: "apni-chhat-apna-ghar-pmt-score-60-and-pser-verification-2026",
+    image: "/images/apni-chhat.jpg",
+    title: "Apni Chhat Apna Ghar PMT Score <= 60 & PSER Verification Guide (2026)",
+    urduTitle: "اپنی چھت اپنا گھر پی ایم ٹی سکور 60 اور پی ایس ای آر تصدیق گائیڈ 2026",
+    category: "Housing",
+    excerpt:
+      "Understand why PMT Score <= 60 is required for Apni Chhat Apna Ghar interest-free housing loans and how PSER data affects your eligibility.",
+    metaTitle: "Apni Chhat Apna Ghar PMT Score 60 & PSER Guide 2026",
+    metaDescription:
+      "Learn how PMT Score <= 60 and PSER registration work for CM Punjab Apni Chhat Apna Ghar interest-free housing loans on acag.punjab.gov.pk.",
+    date: "December 12, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://acag.punjab.gov.pk/",
+    officialPortalLabel: "Check Status on acag.punjab.gov.pk",
+    overview: [
+      { label: "Official Portal", value: "acag.punjab.gov.pk" },
+      { label: "PMT Threshold", value: "60 or Less (via PSER/NSER)" },
+      { label: "Helpline", value: "0800-09100 (PHATA)" },
+    ],
+    sections: [
+      {
+        id: "pmt-score-60",
+        heading: "What Is PMT Score <= 60 and Can You Check It Online?",
+        paragraphs: [
+          "The Proxy Means Test (PMT) score is calculated from your household's socio-economic registry (PSER/NSER). There is no public standalone website to view your exact numeric PMT score.",
+          "To verify eligibility, log in directly to acag.punjab.gov.pk or call the official PHATA helpline at 0800-09100.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I calculate or edit my PMT score myself?",
+        answer: "No. PMT scores are system-generated by government registries (PSER/NSER) based on verified household survey records.",
+      },
+    ],
+  },
 ];
