@@ -4,9 +4,9 @@ import { ChevronRight } from "lucide-react";
 import { StatusCheckTool } from "@/components/StatusCheckTool";
 
 export const metadata: Metadata = {
-  title: "E-Bike & Honhaar Status Check by CNIC Guide - Honhaar Ebikes",
+  title: "E-Bike & Honhaar Status Check by CNIC (2026 Guide)",
   description:
-    "Step-by-step guide for CM Punjab E-Bike Phase 3 and Honhaar Scholarship 2026 status check by CNIC on official government portals.",
+    "Check CM Punjab E-Bike Phase 3 balloting and Honhaar Scholarship 2026 application status by 13-digit CNIC on official Punjab government portals.",
   alternates: {
     canonical: "/status-check/",
   },
@@ -37,6 +37,38 @@ export default function StatusCheckPage() {
       </div>
 
       <StatusCheckTool />
+
+      <section className="rounded-xl border border-gray-200 bg-gray-50 p-6 space-y-3">
+        <h2 className="font-heading text-lg font-bold text-black">
+          Essential Next Steps After Checking Your Status
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+          <Link
+            href="/e-bike-balloting-result/"
+            className="rounded-lg border border-gray-200 bg-white p-3 font-medium text-gov-primary hover:border-gov-primary transition-colors"
+          >
+            E-Bike Balloting Result 2026 &amp; Waiting List Meaning &rarr;
+          </Link>
+          <Link
+            href="/blog/ebike-bop-9267-sms-guarantor-biometric-physical-verification-2026/"
+            className="rounded-lg border border-gray-200 bg-white p-3 font-medium text-gov-primary hover:border-gov-primary transition-colors"
+          >
+            BOP 9267 SMS &amp; Guarantor Biometric Verification Guide &rarr;
+          </Link>
+          <Link
+            href="/blog/cm-punjab-ebike-bank-status-pending-bop-solution-2026/"
+            className="rounded-lg border border-gray-200 bg-white p-3 font-medium text-gov-primary hover:border-gov-primary transition-colors"
+          >
+            Fix E-Bike Bank Status Pending in BOP &rarr;
+          </Link>
+          <Link
+            href="/blog/honhaar-scholarship-affidavit-and-merit-formula-guide/"
+            className="rounded-lg border border-gray-200 bg-white p-3 font-medium text-gov-primary hover:border-gov-primary transition-colors"
+          >
+            Honhaar Scholarship E-Stamp Affidavit &amp; Merit Formula &rarr;
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

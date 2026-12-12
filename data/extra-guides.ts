@@ -81,7 +81,7 @@ export const PM_LAPTOP_GUIDE: GuideArticle = {
   slug: "/pm-laptop-scheme",
   title: "PM Youth Laptop Scheme 2026 – Eligibility, Merit Criteria & Status Guide",
   urduTitle: "وزیراعظم یوتھ لیپ ٹاپ سکیم 2026: اہلیت، میرٹ اور اپلائی کرنے کا طریقہ",
-  metaTitle: "PM Laptop & 500,000 Chromebook Scheme 2026 | Merit & Portal Check - Honhaar Ebikes",
+  metaTitle: "PM Laptop & Chromebook Scheme 2026 Merit & Apply",
   metaDescription:
     "Dec 2026 Update: Check PM Youth Laptop Scheme Phase 4/5 (Core i7 via HEC) & 500,000 Chromebooks with MiFi for Grade 9+ students, CGPA criteria, and laptop.pmyp.gov.pk.",
   author: "Sargodha Student Team",
@@ -210,7 +210,7 @@ export const BISP_8171_GUIDE: GuideArticle = {
   slug: "/bisp-8171",
   title: "BISP 8171 Kafalat & Taleemi Wazaif – Online CNIC Payment Check Guide 2026",
   urduTitle: "بے نظیر انکم سپورٹ 8171: شناختی کارڈ کے ذریعے رقم اور اہلیت چیک کرنے کا طریقہ",
-  metaTitle: "BISP 8171 Payment Check Online 2026 | CNIC Verification Guide - Honhaar Ebikes",
+  metaTitle: "BISP 8171 Payment Check Online 2026 by CNIC",
   metaDescription:
     "Safe step-by-step guide for BISP 8171 Kafalat and Taleemi Wazaif payment check by CNIC via official 8171.bisp.gov.pk portal and SMS.",
   author: "Sargodha Student Team",

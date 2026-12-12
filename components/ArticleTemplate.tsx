@@ -109,6 +109,66 @@ export function ArticleTemplate({ guide }: { guide: GuideArticle }) {
         </span>
       </nav>
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                {
+                  "@type": "ListItem",
+                  position: 1,
+                  name: "Home",
+                  item: SITE_CONFIG.url,
+                },
+                {
+                  "@type": "ListItem",
+                  position: 2,
+                  name: guide.title,
+                  item: `${pageUrl}/`,
+                },
+              ],
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: guide.metaTitle || guide.title,
+              description: guide.metaDescription,
+              datePublished: guide.date,
+              dateModified: guide.date,
+              author: {
+                "@type": "Organization",
+                name: guide.author || SITE_CONFIG.name,
+              },
+              publisher: {
+                "@type": "Organization",
+                name: SITE_CONFIG.name,
+                url: SITE_CONFIG.url,
+              },
+              mainEntityOfPage: `${pageUrl}/`,
+            },
+            ...(guide.faqs.length > 0
+              ? [
+                  {
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    mainEntity: guide.faqs.map((faq) => ({
+                      "@type": "Question",
+                      name: faq.question,
+                      acceptedAnswer: {
+                        "@type": "Answer",
+                        text: faq.answer,
+                      },
+                    })),
+                  },
+                ]
+              : []),
+          ]),
+        }}
+      />
+
       <AdSlot slotType="header" className="mt-2 mb-6" />
 
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">

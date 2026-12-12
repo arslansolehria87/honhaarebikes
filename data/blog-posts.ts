@@ -368,9 +368,9 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Transport",
     excerpt:
       "Seeing 'Student Bonafide: Verified' and 'License: Verified' but 'Bank Status: Pending' on bikes.punjab.gov.pk? Learn exact BOP verification rules and how to clear it fast.",
-    metaTitle: "E-Bike Bank Status Pending in BOP Solution 2026 - Honhaar Ebikes",
+    metaTitle: "E-Bike Bank Status Pending in BOP Solution (2026)",
     metaDescription:
-      "Why is Bank Status Pending on CM Punjab E-Bike portal? Complete guide on Bank of Punjab (BOP) guarantor SIM check, income proof, and credit clearance.",
+      "Seeing 'Bank Status: Pending' on bikes.punjab.gov.pk? Learn exact Bank of Punjab (BOP) guarantor SIM, income proof, and biometric clearance steps.",
     date: "December 7, 2026",
     readingTime: "6 min read",
     officialPortalUrl: "https://bikes.punjab.gov.pk/",
@@ -430,9 +430,9 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Transport",
     excerpt:
       "Step-by-step guide on what happens after Bank Status is Approved: downloading the BOP challan, NADRA biometric verification, insurance/registration, and bike handover.",
-    metaTitle: "E-Bike Phase 3 BOP Challan, Biometric & Delivery Schedule 2026",
+    metaTitle: "E-Bike Phase 3 BOP Challan, Biometric & Delivery 2026",
     metaDescription:
-      "Complete guide for CM Punjab E-Bike Phase 3 winners: BOP challan payment, biometric verification, guarantor signing, and December 2026 delivery schedule.",
+      "Selected in CM Punjab E-Bike Phase 3? Complete guide for BOP challan payment, NADRA biometric verification, guarantor signing, and Dec 2026 delivery.",
     date: "December 7, 2026",
     readingTime: "5 min read",
     officialPortalUrl: "https://bikes.punjab.gov.pk/",
@@ -530,9 +530,9 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Education",
     excerpt:
       "Understand the exact PHEC merit formula, E-Stamp Rs 50/100 affidavit rules, and how to avoid rejection during university scrutiny.",
-    metaTitle: "Honhaar Scholarship E-Stamp Affidavit Sample & Merit Formula (Dec 2026) - Honhaar Ebikes",
+    metaTitle: "Honhaar Scholarship Affidavit Sample & Merit Formula 2026",
     metaDescription:
-      "Download exact PHEC Rs 50/100 E-Stamp income affidavit wording & check the 30% Matric + 70% Inter Honhaar Scholarship 2026 merit formula before university scrutiny.",
+      "Get the exact PHEC Rs 50/100 E-Stamp income affidavit wording and 30% Matric + 70% Inter Honhaar Scholarship 2026 merit formula to avoid scrutiny rejection.",
     date: "December 2, 2026",
     readingTime: "6 min read",
     officialPortalUrl: "https://honhaarscholarship.punjabhec.gov.pk/",
@@ -586,9 +586,9 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Transport",
     excerpt:
       "Everything students need to know about the Rs 199,000 electric scooty, Rs 90,000 GoPb subsidy, Rs 3,028 monthly plan, and 16+ juvenile permit.",
-    metaTitle: "CM Punjab E-Bike Phase 3 December 2026 Delivery & Juvenile License Guide - Honhaar Ebikes",
+    metaTitle: "E-Bike Phase 3 Dec 2026 Delivery & Juvenile License",
     metaDescription:
-      "CM Punjab E-Bike Scheme Phase 3 December 2026 update: Rs 199,000 price, Rs 90,000 subsidy, 3-year 0% interest plan, and 16-year juvenile driving permit guide.",
+      "CM Punjab E-Bike Phase 3 December 2026 update: Rs 199,000 scooty price, Rs 90,000 subsidy, Rs 3,028 monthly plan, and 16+ juvenile driving permit.",
     date: "December 2, 2026",
     readingTime: "6 min read",
     officialPortalUrl: "https://bikes.punjab.gov.pk/",

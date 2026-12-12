@@ -22,9 +22,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms",
   ];
 
+  const routeLastModified: Record<string, string> = {
+    "": "2026-12-12",
+    "/blog": "2026-12-12",
+    "/e-bike-balloting-result": "2026-12-10",
+    "/e-bike-scheme-phase-3": "2026-12-09",
+    "/honhaar-scholarship-2026": "2026-12-09",
+    "/status-check": "2026-12-09",
+  };
+
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${SITE_CONFIG.url}${route}/`,
-    lastModified: new Date("2026-12-02"),
+    lastModified: new Date(routeLastModified[route] ?? "2026-12-02"),
     changeFrequency: route === "" || route === "/blog" ? "daily" : "weekly",
     priority:
       route === ""
@@ -34,12 +43,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
         : 0.7,
   }));
 
-  const blogEntries: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
-    url: `${SITE_CONFIG.url}/blog/${post.slug}/`,
-    lastModified: new Date("2026-12-02"),
-    changeFrequency: "weekly",
-    priority: 0.8,
-  }));
+  const blogEntries: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => {
+    const parsed = new Date(post.date);
+    const validDate = Number.isNaN(parsed.getTime()) ? new Date("2026-12-02") : parsed;
+    return {
+      url: `${SITE_CONFIG.url}/blog/${post.slug}/`,
+      lastModified: validDate,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    };
+  });
 
   return [...staticEntries, ...blogEntries];
 }

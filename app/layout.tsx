@@ -34,11 +34,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
     default:
-      "Honhaar Scholarship 2026 Apply Online | E-Bike Scheme Phase 3 Status Check - Honhaar Ebikes",
+      "Honhaar Scholarship 2026 & Punjab E-Bike Phase 3 Guide",
     template: "%s | Honhaar Ebikes",
   },
   description:
-    "Latest updates on Honhaar Scholarship 2026 apply online and CM Punjab E-Bike Scheme Phase 3 status check, eligibility, dates, and official portal guides.",
+    "Official portal guides for Honhaar Scholarship 2026, CM Punjab E-Bike Phase 3 balloting result, BOP 9267 SMS, and CNIC status check.",
   keywords: [
     "Honhaar Scholarship 2026",
     "Honhaar Scholarship Apply Online",
