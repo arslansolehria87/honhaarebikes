@@ -14,8 +14,17 @@ export const metadata: Metadata = {
 };
 
 export default function StatusCheckPage() {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.honhaarebikes.com/" },
+      { "@type": "ListItem", position: 2, name: "Status Check & Student Tools", item: "https://www.honhaarebikes.com/status-check/" },
+    ],
+  };
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 space-y-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <nav
         aria-label="Breadcrumb"
         className="flex items-center gap-1.5 text-sm text-gray-500"
