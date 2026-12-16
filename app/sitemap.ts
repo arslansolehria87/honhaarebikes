@@ -23,8 +23,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const routeLastModified: Record<string, string> = {
-    "": "2026-12-12",
-    "/blog": "2026-12-12",
+    "": "2026-12-16",
+    "/blog": "2026-12-16",
     "/e-bike-balloting-result": "2026-12-10",
     "/e-bike-scheme-phase-3": "2026-12-09",
     "/honhaar-scholarship-2026": "2026-12-09",

@@ -20,6 +20,58 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cm-maryam-nawaz-apple-laptop-and-honhaar-178000-expansion-dec-2026",
+    image: "/images/honhaar-scholarship.jpg",
+    title: "CM Maryam Nawaz Apple Laptop Scheme & Honhaar 178,000 Expansion (Dec 2026)",
+    urduTitle: "سی ایم مریم نواز ایپل لیپ ٹاپ سکیم اور ہونہار سکالرشپ 178,000 طلبہ تک توسیع — دسمبر 2026 اپڈیٹ",
+    category: "Education",
+    excerpt:
+      "Mid-December 2026 Punjab HED update: CM Maryam Nawaz approves Apple laptops (Blue for boys, Pink for girls) and scales Honhaar Scholarship up to 178,000 students including Sindh merit seats.",
+    metaTitle: "CM Maryam Nawaz Apple Laptop & Honhaar 178,000 Update 2026",
+    metaDescription:
+      "Latest Dec 2026 official Punjab HED update: CM Maryam Nawaz approves Apple laptops (Blue/Pink), considers Intermediate students, and expands Honhaar Scholarship to 178,000 students.",
+    date: "December 16, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://cmlaptophed.punjab.gov.pk/",
+    officialPortalLabel: "Check Official HED Portal (cmlaptophed.punjab.gov.pk)",
+    overview: [
+      { label: "Laptop Policy", value: "Apple Laptops Approved (Blue & Pink)" },
+      { label: "Intermediate Quota", value: "Under Consideration (Portal Not Yet Open)" },
+      { label: "Honhaar Expansion", value: "Up to 178,000 Students (Includes Sindh Merit)" },
+      { label: "Official Portals", value: "cmlaptophed.punjab.gov.pk / honhaarscholarship.punjabhec.gov.pk" },
+    ],
+    sections: [
+      {
+        id: "apple-laptop-decision",
+        heading: "CM Punjab Approves Apple Laptops (Blue & Pink) Under Laptop Scheme",
+        urduNote: "وزیر اعلیٰ پنجاب مریم نواز نے ہائر ایجوکیشن ڈیپارٹمنٹ کے اجلاس میں طلبہ کے لیے ایپل لیپ ٹاپ (لڑکوں کے لیے نیلا اور لڑکیوں کے لیے گلابی) دینے کی منظوری دے دی ہے۔",
+        paragraphs: [
+          "In a Higher Education Department (HED) review meeting chaired by Chief Minister Maryam Nawaz Sharif in Lahore in mid-December 2026, the Punjab government approved providing advanced Apple laptops to deserving students, featuring blue devices for male students and pink devices for female students.",
+          "The HED also reviewed ~250,000 accumulated applications and agreed to consider expanding eligibility to Intermediate students on strict merit. Note: New online registration for Intermediate students is still under consideration and NOT open yet; cmlaptophed.punjab.gov.pk currently shows Phase II submissions closed while division-wise distribution continues.",
+        ],
+      },
+      {
+        id: "honhaar-178000-expansion",
+        heading: "Honhaar Scholarship Scaled to 178,000 Students & Sindh Inclusion",
+        urduNote: "ہونہار سکالرشپ کا دائرہ کار 178,000 طلبہ تک بڑھانے اور سندھ کے میرٹ طلبہ کو بھی شامل کرنے کی منظوری دی گئی ہے۔",
+        paragraphs: [
+          "During the same mid-December 2026 education review, the Punjab government approved scaling Honhaar Scholarship financial assistance to 178,000 eligible students and extending merit-based seats to students from Sindh alongside existing regional quotas.",
+          "Independent Portal Note: HonhaarEbikes.com is an independent informational guide. Always verify official merit lists and application openings directly at honhaarscholarship.punjabhec.gov.pk and cmlaptophed.punjab.gov.pk.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Are applications open for the new Apple Laptop Scheme or Intermediate students?",
+        answer: "Not yet. While CM Maryam Nawaz approved Apple laptops and Intermediate inclusion is under consideration, cmlaptophed.punjab.gov.pk currently shows Phase II application submission closed. Beware of fake registration links.",
+      },
+      {
+        question: "How many students are covered under the expanded Honhaar Scholarship?",
+        answer: "Following the December 2026 review meeting, directions were issued to expand Honhaar Scholarship coverage to 178,000 eligible students, including merit-based seats for Sindh.",
+      },
+    ],
+  },
+  {
     slug: "ebike-bop-9267-sms-guarantor-biometric-physical-verification-2026",
     image: "/images/ebike-bop-status.jpg",
     title: "CM Punjab E-Bike BOP 9267 SMS, Guarantor Biometric & Dec 15 Delivery Alert (2026)",
