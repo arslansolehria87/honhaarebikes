@@ -20,6 +20,63 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "honhaar-scholarship-phase-3-merit-list-selected-students-verification-dec-2026",
+    image: "/images/honhaar-merit-scrutiny.jpg",
+    title: "Honhaar Scholarship Phase 3 Merit Lists & Selected Students Verification (Dec 2026)",
+    urduTitle: "ہونہار سکالرشپ فیز 3 میرٹ لسٹیں جاری — منتخب طلبہ اپنا سٹیٹس اور دستاویزات تصدیق کیسے چیک کریں",
+    category: "Education",
+    excerpt:
+      "Honhaar Scholarship Phase 3 provisional merit lists are rolling out across universities. Check your selection status by CNIC or Application ID on honhaarscholarship.punjabhec.gov.pk and prepare scrutiny documents.",
+    metaTitle: "Honhaar Scholarship Phase 3 Merit List & Status Check (Dec 2026)",
+    metaDescription:
+      "Check Honhaar Scholarship Phase 3 provisional merit list and selected student status via CNIC or Application ID on honhaarscholarship.punjabhec.gov.pk, plus required Financial Aid Office scrutiny documents.",
+    date: "December 24, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://honhaarscholarship.punjabhec.gov.pk/",
+    officialPortalLabel: "Check Selection Status on Official PHEC Portal",
+    overview: [
+      { label: "Official Portal", value: "honhaarscholarship.punjabhec.gov.pk" },
+      { label: "Lookup Method", value: "CNIC (No Dashes) or Application ID" },
+      { label: "Next Step", value: "University Financial Aid / Scrutiny Verification" },
+      { label: "PHEC Helpline", value: "042-99231903 / 042-99231904" },
+    ],
+    sections: [
+      {
+        id: "how-to-check-phase-3-selection",
+        heading: "How to Check Your Honhaar Scholarship Phase 3 Selection Status",
+        urduNote: "طلبہ اپنا 13 ہندسوں کا شناختی کارڈ نمبر (ڈیش کے بغیر) یا ایپلیکیشن آئی ڈی درج کر کے آفیشل پورٹل پر اپنی سلیکشن کا سٹیٹس چیک کر سکتے ہیں۔",
+        bullets: [
+          "1. Visit the official Punjab Higher Education Commission portal at honhaarscholarship.punjabhec.gov.pk.",
+          "2. Open the Status Check tool and search using your Application ID or 13-digit CNIC number (entered without dashes).",
+          "3. Also check the official website and Financial Aid notice board of your own university (e.g., PU, BZU, IUB, UET, or affiliated public/private HEIs), as provisional merit lists are published institution-by-institution.",
+          "4. If your status shows Provisionally Selected or Under Scrutiny, contact your campus Focal Person immediately for physical document verification dates.",
+        ],
+      },
+      {
+        id: "required-scrutiny-documents",
+        heading: "Documents Required for Institutional Scrutiny & Final Award",
+        urduNote: "پروویژنل میرٹ لسٹ میں نام آنے کے بعد یونیورسٹی کے فنانشل ایڈ آفس میں اصل اور کاپی دستاویزات کی فزیکل تصدیق کروانا لازمی ہے۔",
+        bullets: [
+          "Printed Honhaar Scholarship online application form",
+          "Applicant CNIC / B-Form, Student ID card, and Punjab Domicile",
+          "Matric and Intermediate (FA/FSc/ICS) verified result cards",
+          "Father/Guardian Income Certificate or required e-stamp affidavit + recent household utility bills",
+          "Official PHEC Helpdesk (if portal issues occur): 042-99231903 / 042-99231904 or honhaar@punjabhec.gov.pk",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Where can I check if my name is on the Honhaar Scholarship Phase 3 Merit List?",
+        answer: "Check your individual status directly at honhaarscholarship.punjabhec.gov.pk using your Application ID or CNIC (without dashes), and also check your university's official Financial Aid / Scholarships notice board.",
+      },
+      {
+        question: "What should provisionally selected students do next?",
+        answer: "Print your Honhaar application form and report to your university's Financial Aid Office / Focal Person with original and attested copies of Matric/Inter result cards, CNIC/B-Form, Domicile, Income Affidavit, and utility bills for physical scrutiny.",
+      },
+    ],
+  },
+  {
     slug: "cm-maryam-nawaz-apple-laptop-and-honhaar-178000-expansion-dec-2026",
     image: "/images/honhaar-scholarship.jpg",
     title: "CM Maryam Nawaz Apple Laptop Scheme & Honhaar 178,000 Expansion (Dec 2026)",
