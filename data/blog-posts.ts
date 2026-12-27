@@ -20,6 +20,60 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cm-punjab-ebike-phase-2-delivery-dec-30-and-verification-pending-helpline-2026",
+    image: "/images/ebike-delivery-challan.jpg",
+    title: "CM Punjab E-Bike Phase 2 Delivery Starts Dec 30 & Verification Pending Helpline (2026)",
+    urduTitle: "سی ایم پنجاب ای بائیک فیز 2 ڈلیوری 30 دسمبر سے شروع — Verification Pending طلبہ فوری ہیلپ لائن پر رابطہ کریں",
+    category: "Transport",
+    excerpt:
+      "Punjab Education Minister Rana Sikandar Hayat announced E-Bike Phase 2 physical distribution begins December 30, 2026. Students with 'Verification Pending' or missed reference calls must contact 042-99030288 immediately.",
+    metaTitle: "CM Punjab E-Bike Delivery Dec 30 & Verification Pending Helpline 2026",
+    metaDescription:
+      "CM Punjab E-Bike Phase 2 bike delivery begins December 30, 2026. Check your CNIC ballot status at bikes.punjab.gov.pk/ballot-result and resolve Verification Pending via 042-99030288.",
+    date: "December 27, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://bikes.punjab.gov.pk/ballot-result",
+    officialPortalLabel: "Check E-Bike Ballot & Verification Status",
+    overview: [
+      { label: "Delivery Rollout Date", value: "December 30, 2026" },
+      { label: "Official Status Portal", value: "bikes.punjab.gov.pk/ballot-result" },
+      { label: "Reference Verification Helpline", value: "042-99030288" },
+      { label: "Official Support Email", value: "support@bikes.punjab.gov.pk" },
+    ],
+    sections: [
+      {
+        id: "dec-30-ebike-delivery-rollout",
+        heading: "CM Punjab E-Bike Phase 2 Physical Delivery Begins December 30, 2026",
+        urduNote: "صوبائی وزیر تعلیم رانا سکندر حیات کے اعلان کے مطابق منتخب طلبہ کو الیکٹرک بائیکس کی فزیکل ڈلیوری 30 دسمبر 2026 سے شروع کی جا رہی ہے۔",
+        bullets: [
+          "1. Punjab Education Minister Rana Sikandar Hayat confirmed that physical handover and distribution of electric bikes to verified Phase 2 students starts on December 30, 2026.",
+          "2. The Transport Department did not issue a general division-wise PDF list; students must check their individual status (Selected or Waiting List) at bikes.punjab.gov.pk/ballot-result using their 13-digit CNIC without dashes.",
+          "3. Selected students must complete Bank of Punjab (BOP) interest-free loan documentation and guarantor biometric verification before final bike handover.",
+        ],
+      },
+      {
+        id: "resolve-verification-pending-calls",
+        heading: "Urgent Action for 'Verification Pending' or 'Failed' Reference Status",
+        urduNote: "جن طلبہ کے پورٹل پر Verification Pending یا Failed آ رہا ہے، ان کے ضامن/ریفرنس فوری طور پر 042-99030288 پر کال کر کے تصدیق مکمل کروائیں ورنہ کوٹہ ویٹنگ لسٹ کو منتقل ہو سکتا ہے۔",
+        bullets: [
+          "If your portal status shows 'Verification Pending' or 'Failed' because your designated references missed verification calls, have your reference call the official helpline 042-99030288 immediately.",
+          "Unverified allocations risk being reassigned to students on the waiting list once distribution begins.",
+          "For portal discrepancies or support requests, email the Transport Department directly at support@bikes.punjab.gov.pk.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "When will CM Punjab E-Bike Phase 2 distribution start?",
+        answer: "According to Punjab Education Minister Rana Sikandar Hayat, physical delivery and distribution of electric bikes to verified selected students begins on December 30, 2026.",
+      },
+      {
+        question: "What should I do if my E-Bike status says 'Verification Pending'?",
+        answer: "If your status is 'Verification Pending' or 'Failed' due to missed reference verification calls, ask your designated reference to immediately call 042-99030288 or email support@bikes.punjab.gov.pk before your slot passes to the waiting list.",
+      },
+    ],
+  },
+  {
     slug: "honhaar-scholarship-phase-3-merit-list-selected-students-verification-dec-2026",
     image: "/images/honhaar-merit-scrutiny.jpg",
     title: "Honhaar Scholarship Phase 3 Merit Lists & Selected Students Verification (Dec 2026)",
