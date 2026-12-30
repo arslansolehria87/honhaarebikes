@@ -20,6 +20,78 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cm-maryam-nawaz-launches-punjab-ebike-distribution-punjab-stadium-dec-30-2026",
+    title: "CM Maryam Nawaz Formally Launches Punjab E-Bike Phase 2 Distribution at Punjab Stadium (Dec 30, 2026)",
+    urduTitle: "وزیر اعلیٰ مریم نواز نے پنجاب اسٹیڈیم لاہور میں ای بائیک فیز 2 کی تقسیم کا باضابطہ آغاز کر دیا (30 دسمبر 2026)",
+    category: "Transport",
+    image: "/images/ebike-scooty.jpg",
+    excerpt:
+      "CM Maryam Nawaz Sharif formally launched the CM Punjab E-Bike Scheme Phase 2 distribution rollout on December 30, 2026, at Punjab Stadium, Lahore, with 3,300+ students invited for the initial Lahore rollout and district deliveries expanding through April 2027.",
+    metaTitle: "CM Punjab E-Bike Phase 2 Distribution Launched Dec 30, 2026 | Punjab Stadium Lahore",
+    metaDescription:
+      "Official Dec 30, 2026 update: CM Maryam Nawaz launches CM Punjab E-Bike Phase 2 distribution at Punjab Stadium Lahore. Check Event Information Pack, Rs. 90,000 subsidy, Rs. 3,028/month installment, and April 2027 district rollout details.",
+    date: "December 30, 2026",
+    readingTime: "4 min read",
+    officialPortalUrl: "https://bikes.punjab.gov.pk",
+    officialPortalLabel: "Check CNIC & Download Event Pack on bikes.punjab.gov.pk",
+    overview: [
+      { label: "Launch Date & Venue", value: "December 30, 2026 — Punjab Stadium, Lahore" },
+      { label: "Initial Lahore Rollout", value: "3,300+ Verified Students" },
+      { label: "Other Punjab Districts", value: "Phased Rollout Through April 2027" },
+      { label: "Subsidy & Installment", value: "Rs. 90,000 Subsidy | ~Rs. 3,028/mo (36 mos, 0% markup)" },
+    ],
+    sections: [
+      {
+        id: "punjab-stadium-launch-dec-30",
+        heading: "Punjab Stadium Lahore Launch Ceremony (December 30, 2026)",
+        urduNote: "وزیر اعلیٰ مریم نواز نے 30 دسمبر 2026 کو پنجاب اسٹیڈیم لاہور میں ای بائیک فیز 2 کی تقسیم کا باضابطہ آغاز کر دیا۔ ابتدائی مرحلے میں 3,300 سے زائد طلبہ کو مدعو کیا گیا۔",
+        bullets: [
+          "The Government of Punjab formally began Phase 2 electric bike distribution on December 30, 2026, at Punjab Stadium, Lahore, inaugurated by Chief Minister Maryam Nawaz Sharif.",
+          "Over 3,300 verified students were invited for the opening Lahore distribution rollout.",
+          "Following the Lahore launch, deliveries across other Punjab districts will expand in phases through April 2027.",
+        ],
+      },
+      {
+        id: "event-information-pack-requirement",
+        heading: "Event Information Pack Requirement via bikes.punjab.gov.pk",
+        urduNote: "تقریب میں شریک طلبہ کو ہدایت کی گئی کہ وہ bikes.punjab.gov.pk سے شناختی کارڈ کے ذریعے اپنا ایونٹ انفارمیشن پیک ڈاؤن لوڈ اور پرنٹ کر کے ساتھ لائیں۔",
+        bullets: [
+          "Students attending the Punjab Stadium ceremony were instructed to download and carry a printed Event Information Pack using their CNIC on bikes.punjab.gov.pk.",
+          "Applicants awaiting allotment in upcoming district batches should monitor their CNIC dashboard on bikes.punjab.gov.pk for batch schedule updates.",
+        ],
+      },
+      {
+        id: "subsidy-installment-terms-dec-30",
+        heading: "Subsidy, Installment & Coverage Terms",
+        urduNote: "حکومتِ پنجاب ای بائیک پر 90,000 روپے سبسڈی، زیرو ڈاؤن پیمنٹ، بلاسود 36 ماہ کی اقساط اور انشورنس و رجسٹریشن کی سہولت فراہم کر رہی ہے۔",
+        bullets: [
+          "Total E-Bike Price: Rs. 199,000",
+          "Government Capital Subsidy: Rs. 90,000",
+          "Down Payment & Markup: Rs. 0 down payment and 0% interest",
+          "Monthly Installment: Approx. Rs. 3,028/month over 36 months",
+          "Government-Covered Extras: Insurance, registration, and token taxes covered by the Government of Punjab",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "When did CM Punjab E-Bike Phase 2 distribution officially start?",
+        answer:
+          "CM Maryam Nawaz Sharif formally launched Phase 2 E-Bike distribution on December 30, 2026, at Punjab Stadium, Lahore, with 3,300+ students invited for the initial Lahore rollout."
+      },
+      {
+        question: "What document was required for the Punjab Stadium ceremony?",
+        answer:
+          "Invited students were instructed to carry a printed Event Information Pack downloaded via their CNIC from bikes.punjab.gov.pk."
+      },
+      {
+        question: "When will other Punjab districts receive Phase 2 E-Bikes?",
+        answer:
+          "After the December 30, 2026 Lahore launch, deliveries will expand across other Punjab districts in phases through April 2027."
+      }
+    ]
+  },
+  {
     slug: "cm-punjab-ebike-phase-2-delivery-dec-30-and-verification-pending-helpline-2026",
     image: "/images/ebike-delivery-challan.jpg",
     title: "CM Punjab E-Bike Phase 2 Delivery Starts Dec 30 & Verification Pending Helpline (2026)",
