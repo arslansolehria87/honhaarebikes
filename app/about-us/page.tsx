@@ -7,7 +7,7 @@ import { SITE_CONFIG } from "@/data/schemes";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Honhaar Ebikes.com, created by a 6th-semester University of Sargodha student to help Pakistani students with accurate government scheme guides.",
+    "Learn about Honhaar Ebikes.com, created by a University of Sargodha student to help Pakistani students with accurate government scheme guides.",
   alternates: {
     canonical: "/about-us/",
   },
@@ -39,7 +39,7 @@ export default function AboutUsPage() {
       <div className="space-y-5 text-base leading-[1.7] text-gov-text">
         <p>
           <strong>{SITE_CONFIG.domain}</strong> is an independent informational
-          platform created by a 6th-semester student of{" "}
+          platform created by a student of{" "}
           <strong>University of Sargodha</strong> studying{" "}
           <strong>Mobile Application Development and E-Commerce</strong>.
         </p>
@@ -75,11 +75,11 @@ export default function AboutUsPage() {
           <CardContent className="p-5 space-y-2">
             <ShieldCheck className="h-7 w-7 text-gov-primary" />
             <h2 className="font-heading text-lg font-bold text-black">
-              Zero Data Collection
+              No CNIC or Passwords
             </h2>
             <p className="text-sm text-gov-text">
               We never ask for passwords or store CNIC numbers. All applications
-              redirect to official .gov.pk portals.
+              happen on the official .gov.pk portals, not on this site.
             </p>
           </CardContent>
         </Card>

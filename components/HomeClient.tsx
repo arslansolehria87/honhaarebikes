@@ -9,11 +9,9 @@ import {
   ArrowRight,
   GraduationCap,
   Bike,
-  CheckCircle2,
   ShieldCheck,
   Clock,
   BookOpen,
-  PlayCircle,
   Bell,
 } from "lucide-react";
 import { SCHEMES } from "@/data/schemes";
@@ -31,14 +29,11 @@ import {
 import { AdSlot } from "@/components/AdSlot";
 import { StatusCheckTool } from "@/components/StatusCheckTool";
 import { SchemeEligibilityFinder } from "@/components/SchemeEligibilityFinder";
-import { useToast } from "@/components/ui/use-toast";
 
 const POPULAR_TAGS = ["Honhaar", "E-Bike", "Laptop", "Apni Chhat"];
 
 export function HomeClient() {
-  const { toast } = useToast();
   const [query, setQuery] = useState("");
-  const [newsletterEmail, setNewsletterEmail] = useState("");
 
   const filteredSchemes = SCHEMES.filter((scheme) => {
     const q = query.trim().toLowerCase();
@@ -50,16 +45,6 @@ export function HomeClient() {
       scheme.keywords.some((k) => k.toLowerCase().includes(q))
     );
   });
-
-  const handleNewsletter = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!newsletterEmail.trim()) return;
-    toast({
-      title: "Subscribed Successfully!",
-      description: `Scheme alerts will be sent to ${newsletterEmail}.`,
-    });
-    setNewsletterEmail("");
-  };
 
   return (
     <div className="bg-white">
@@ -96,7 +81,7 @@ export function HomeClient() {
                   priority
                 />
                 <div className="absolute left-3 top-3">
-                  <Badge variant="open">Open / Active</Badge>
+                  <Badge variant="open">Merit List Stage</Badge>
                 </div>
               </div>
               <CardHeader className="pb-2">
@@ -113,8 +98,8 @@ export function HomeClient() {
                   100% Tuition Fee Free • 50,000 Scholarships
                 </p>
                 <p className="text-sm text-gray-600">
-                  Income Limit: Below Rs 350,000/month • Last Date: 9 November
-                  2026 (Verification Active)
+                  Income Limit: Below Rs 350,000/month • Applications closed 9
+                  November 2026 — merit list and verification stage
                 </p>
               </CardContent>
               <CardFooter>
@@ -422,28 +407,26 @@ export function HomeClient() {
           <Card className="border-gov-border">
             <CardHeader>
               <div className="flex items-center gap-2 text-gov-primary font-semibold text-sm">
-                <PlayCircle className="h-5 w-5" />
-                Step-by-Step Video Walkthrough
+                <BookOpen className="h-5 w-5" />
+                Read Before You Apply
               </div>
-              <CardTitle>How to Apply Safely on Official Portals</CardTitle>
+              <CardTitle>Written Step-by-Step Guides</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3 text-sm text-gov-text">
-              <div className="flex aspect-video items-center justify-center rounded-lg border border-gov-border bg-gov-primary/5 p-6 text-center">
-                <div className="space-y-2">
-                  <CheckCircle2 className="mx-auto h-10 w-10 text-gov-primary" />
-                  <p className="font-semibold text-black">
-                    Honhaar &amp; E-Bike Official Portal Walkthrough
-                  </p>
-                  <p className="text-xs text-gray-600">
-                    Read our written step-by-step guides with document checklists
-                    and official portal buttons.
-                  </p>
-                  <Button asChild size="sm" variant="outline">
-                    <Link href="/honhaar-scholarship-2026">
-                      Open Step-by-Step Guide
-                    </Link>
-                  </Button>
-                </div>
+              <p>
+                Each guide explains eligibility, documents, common rejection
+                reasons and the official portal steps in plain English and Urdu.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <Button asChild size="sm" variant="outline">
+                  <Link href="/honhaar-scholarship-2026">Honhaar Scholarship</Link>
+                </Button>
+                <Button asChild size="sm" variant="outline">
+                  <Link href="/e-bike-scheme-phase-3">CM Punjab E-Bike</Link>
+                </Button>
+                <Button asChild size="sm" variant="outline">
+                  <Link href="/blog">All Guides</Link>
+                </Button>
               </div>
             </CardContent>
           </Card>
@@ -452,33 +435,21 @@ export function HomeClient() {
             <CardHeader>
               <div className="flex items-center gap-2 text-gov-gold font-semibold text-sm">
                 <Bell className="h-5 w-5" />
-                Free Scheme Alerts
+                Fresh Updates
               </div>
               <CardTitle className="text-white">
-                Subscribe for Merit List &amp; Distribution Alerts
+                Latest Guides
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
               <p className="text-sm text-white/90">
-                Enter your email to receive verified updates whenever Honhaar
-                Scholarship or E-Bike Phase 3 dates are announced.
+                We publish a new guide whenever merit lists or distribution dates
+                are officially announced. Check the guides page for the newest
+                update.
               </p>
-              <form onSubmit={handleNewsletter} className="flex flex-col sm:flex-row gap-2">
-                <Input
-                  type="email"
-                  required
-                  value={newsletterEmail}
-                  onChange={(e) => setNewsletterEmail(e.target.value)}
-                  placeholder="student@example.com"
-                  className="bg-white text-black"
-                />
-                <Button type="submit" variant="gold" className="shrink-0">
-                  Subscribe
-                </Button>
-              </form>
-              <p className="text-xs text-white/75">
-                Zero spam. Only official Punjab &amp; Pakistan scheme updates.
-              </p>
+              <Button asChild variant="gold">
+                <Link href="/blog">Read Latest Guides</Link>
+              </Button>
             </CardContent>
           </Card>
         </div>

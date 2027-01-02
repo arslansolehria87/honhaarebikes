@@ -18,15 +18,14 @@ export function ContactClient() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
     toast({
-      title: "Message Sent Successfully!",
-      description:
-        "Thank you for contacting Honhaar Ebikes.com. Our Sargodha Student Team will respond soon.",
+      title: "Opening your email app",
+      description: `Press Send in your email app to deliver the message to ${SITE_CONFIG.email}.`,
     });
-    setName("");
-    setEmail("");
-    setSubject("");
-    setMessage("");
+    window.location.href = `mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent(
+      subject
+    )}&body=${encodeURIComponent(body)}`;
   };
 
   return (
