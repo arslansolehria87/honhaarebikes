@@ -90,8 +90,8 @@ export default function AboutUsPage() {
               Sargodha Roots
             </h2>
             <p className="text-sm text-gov-text">
-              Maintained by the Sargodha Student Team with verified updates from
-              official notifications.
+              Written and maintained by Arslan, a University of Sargodha
+              student, using official notifications as the source.
             </p>
           </CardContent>
         </Card>

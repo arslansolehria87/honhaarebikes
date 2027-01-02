@@ -132,15 +132,6 @@ export function Footer() {
             </p>
             <div className="flex flex-col gap-2.5 text-sm">
               <a
-                href={SITE_CONFIG.whatsappChannel}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md bg-white/10 px-3 py-2 hover:bg-gov-secondary transition-colors"
-              >
-                <MessageCircle className="h-4 w-4 text-gov-gold" />
-                Join WhatsApp Channel
-              </a>
-              <a
                 href={SITE_CONFIG.facebookPage}
                 target="_blank"
                 rel="noopener noreferrer"

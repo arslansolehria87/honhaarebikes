@@ -7,7 +7,7 @@ export const APNI_CHHAT_GUIDE: GuideArticle = {
   metaTitle: "Apni Chhat Apna Ghar Apply Online 2026 | Eligibility & Loan Guide",
   metaDescription:
     "Apni Chhat Apna Ghar Scheme Phase 2 guide: Rs 15 Lakh interest-free housing loan in Punjab, eligibility criteria, required documents, and official acag.punjab.gov.pk link.",
-  author: "Sargodha Student Team",
+  author: "Arslan Solehria",
   date: "December 2, 2026",
   readingTime: "5 min read",
   officialPortalUrl: "https://acag.punjab.gov.pk/",
@@ -84,7 +84,7 @@ export const PM_LAPTOP_GUIDE: GuideArticle = {
   metaTitle: "PM Laptop & Chromebook Scheme 2026 Merit & Apply",
   metaDescription:
     "Dec 2026 Update: Check PM Youth Laptop Scheme Phase 4/5 (Core i7 via HEC) & 500,000 Chromebooks with MiFi for Grade 9+ students, CGPA criteria, and laptop.pmyp.gov.pk.",
-  author: "Sargodha Student Team",
+  author: "Arslan Solehria",
   date: "December 9, 2026",
   readingTime: "5 min read",
   officialPortalUrl: "https://laptop.pmyp.gov.pk/",
@@ -152,7 +152,7 @@ export const KISAN_TRACTOR_GUIDE: GuideArticle = {
   metaTitle: "Kisan Tractor Scheme 2026 | CM Punjab Green Tractor Subsidy Guide",
   metaDescription:
     "CM Punjab Green Tractor Scheme 2026 guide: Rs 10 Lakh government subsidy per tractor, land ownership eligibility (1 to 50 acres), and official gts.punjab.gov.pk link.",
-  author: "Sargodha Student Team",
+  author: "Arslan Solehria",
   date: "December 2, 2026",
   readingTime: "5 min read",
   officialPortalUrl: "https://gts.punjab.gov.pk/",
@@ -213,7 +213,7 @@ export const BISP_8171_GUIDE: GuideArticle = {
   metaTitle: "BISP 8171 Payment Check Online 2026 by CNIC",
   metaDescription:
     "Safe step-by-step guide for BISP 8171 Kafalat and Taleemi Wazaif payment check by CNIC via official 8171.bisp.gov.pk portal and SMS.",
-  author: "Sargodha Student Team",
+  author: "Arslan Solehria",
   date: "December 2, 2026",
   readingTime: "4 min read",
   officialPortalUrl: "https://8171.bisp.gov.pk/",

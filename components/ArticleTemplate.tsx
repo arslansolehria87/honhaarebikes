@@ -457,17 +457,18 @@ export function ArticleTemplate({ guide }: { guide: GuideArticle }) {
           <Card className="border-gov-primary/20 bg-gov-surface/40">
             <CardContent className="flex flex-col sm:flex-row items-start gap-4 p-5">
               <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gov-primary text-white font-heading text-xl font-bold">
-                SS
+                AS
               </div>
               <div>
                 <h3 className="font-heading text-lg font-bold text-black">
-                  Written by Sargodha Student Team
+                  Written by Arslan Solehria
                 </h3>
                 <p className="text-sm text-gov-text mt-1">
-                  Compiled by 6th-semester Mobile Application Development &amp;
-                  E-Commerce students at the University of Sargodha to help
-                  Pakistani students access accurate, scam-free updates on
-                  government scholarships and youth schemes.
+                  Arslan is a University of Sargodha student (Mobile Application
+                  Development &amp; E-Commerce) from Sargodha, Punjab. He
+                  compiles these guides from official portal notices to help
+                  Pakistani students understand eligibility, documents and
+                  deadlines, and to avoid fake scheme websites.
                 </p>
               </div>
             </CardContent>
@@ -525,28 +526,6 @@ export function ArticleTemplate({ guide }: { guide: GuideArticle }) {
                   <Badge variant={s.statusVariant}>{s.status}</Badge>
                 </Link>
               ))}
-            </CardContent>
-          </Card>
-
-          <Card className="border-gov-gold/60 bg-amber-50/40">
-            <CardContent className="p-4 space-y-2">
-              <h3 className="font-heading text-base font-bold text-black">
-                Join WhatsApp Alerts
-              </h3>
-              <p className="text-xs text-gov-text">
-                Get instant notifications for Honhaar Scholarship merit lists and
-                E-Bike Phase 3 delivery dates.
-              </p>
-              <Button asChild size="sm" className="w-full">
-                <a
-                  href={SITE_CONFIG.whatsappChannel}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <MessageCircle className="h-4 w-4" />
-                  Join Channel Free
-                </a>
-              </Button>
             </CardContent>
           </Card>
         </aside>

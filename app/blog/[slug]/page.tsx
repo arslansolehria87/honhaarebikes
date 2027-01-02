@@ -38,7 +38,7 @@ export default function BlogPostPage({
     urduTitle: post.urduTitle,
     metaTitle: post.metaTitle,
     metaDescription: post.metaDescription,
-    author: "Sargodha Student Team",
+    author: "Arslan Solehria",
     date: post.date,
     readingTime: post.readingTime,
     officialPortalUrl: post.officialPortalUrl,

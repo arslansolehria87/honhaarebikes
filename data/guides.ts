@@ -42,7 +42,7 @@ export const HONHAAR_GUIDE: GuideArticle = {
   metaTitle: "Honhaar Scholarship 2026 Apply Online & Eligibility",
   metaDescription:
     "Check Honhaar Scholarship 2026 eligibility, 100% tuition fee coverage, required documents, and step-by-step PHEC portal application guide.",
-  author: "Sargodha Student Team",
+  author: "Arslan Solehria",
   date: "December 2, 2026",
   readingTime: "6 min read",
   officialPortalUrl: "https://honhaarscholarship.punjabhec.gov.pk/",
@@ -168,7 +168,7 @@ export const EBIKE_GUIDE: GuideArticle = {
   metaTitle: "CM Punjab E-Bike Phase 3 Status Check & Dec 2026 Update",
   metaDescription:
     "CM Punjab E-Bike Scheme Phase 3 December 2026 update: 100,000 bikes, Rs 199,000 price, Rs 90,000 subsidy, Rs 3,028 monthly installment, and CNIC status check guide.",
-  author: "Sargodha Student Team",
+  author: "Arslan Solehria",
   date: "December 2, 2026",
   readingTime: "6 min read",
   officialPortalUrl: "https://bikes.punjab.gov.pk/",
